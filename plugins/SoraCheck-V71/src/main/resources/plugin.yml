@@ -1,0 +1,28 @@
+name: SoraCheck
+version: ${project.version}
+main: vn.soramc.soracheck.SoraCheckPlugin
+api-version: '1.20'
+authors: [SoraMC]
+description: Hardened V6 Multi-Layer Banned Mod Checker, Anti-FakeBedrock & 24/7 Watchlist Telemetry for SoraMC
+depend: [packetevents]
+softdepend: [floodgate, Geyser-Spigot, nLogin, Vulcan, GriefPrevention]
+
+commands:
+  soracheck:
+    description: Manage SoraCheck V6
+    aliases: [sc, checkmod]
+    permission: soracheck.alerts
+    usage: /sc <check|info|watchlist|audit|strikes|reset|resetbreaker|debug|alerts|reload|status>
+
+permissions:
+  soracheck.admin:
+    description: Full admin access to SoraCheck commands
+    default: op
+    children:
+      soracheck.alerts: true
+  soracheck.alerts:
+    description: Receive SoraCheck staff alerts and toggle /sc alerts
+    default: op
+  soracheck.bypass:
+    description: Bypass mod checking, watchlist, and strike punishments
+    default: false

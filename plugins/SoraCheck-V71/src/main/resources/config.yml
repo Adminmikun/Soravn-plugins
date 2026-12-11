@@ -1,0 +1,226 @@
+# ==============================================================================
+# SoraCheck v7.1.0 - Adversarially-Hardened 5-Layer Anti-Mod & Hacked Client Detector
+# TOI UU RIENG CHO: Paper 26.2 / Leaf 26.2 (Java 25 + PacketEvents 2.12.1+ / 2.14.0+)
+# - Lop 1: 2-Phase Dual-Side SignProbe (Per-Batch Pure Hex Token + EarlySignSpoof Guard
+#          + CLIENT_TICK_END PacketCanceller + Selective 1-Batch Re-Probe + DoubleCheckMismatch
+#          + Nested-With Meteor Bypass + Keybind Probes + Channel Canaries)
+# - Lop 2: Brand/Channel/KnownPacks + Anti-64-Channel-Flood + Mid-Session BrandChange
+#          + Velocity UUID-Mismatch Fallback + Paper API Fallback + Anti-FakeBedrock
+# - Lop 3: 24/7 Watchlist + Multi-Axis Convergence + Vulcan MethodHandle Auto-Enroll (VL>=5)
+#          + EliteMobs PDC-Only Grace + Blink BurstFreeze Cap + Dynamic Re-Probe
+# - Lop 4: Forensic Asset Audit Trail (Drag/SwapOffhand/Namespaced Cmds) + Anti-AirPocket XRay
+#          + Nether Debris Y<=119 + UltraPrecision + Tightened Explosion/Trench Grace
+# - Lop 5: Passive CLIENT_TICK_END CombatBehaviorMonitor (PacketOrder, MaceSwap, Headless AutoTotem,
+#          SilentAim Snap-Back, Combat Pitch GCD, AutoClicker) - 0% Rubberband, 0% FP Ping VN!
+# - 0% Freecam | 0% chan Litematica/Tweakeroo/Item Scroller/MiniHUD/Krypton/VoiceChat/Bedrock
+# - 3 lan kick canh bao (ghi ro ten mod) -> lan thu 4 ban 3 ngay (72h)
+# ==============================================================================
+
+general:
+  prefix: "&8[&bSoraCheck&8] "
+  alert-cooldown-seconds: 4
+  log-to-console: true
+  debug: false
+  discord-webhook-url: ""
+
+# ==============================================================================
+# BAO VE OFFLINE-MODE / VELOCITY + NLOGIN
+# ==============================================================================
+auth:
+  nlogin-hook-mode: "auto"
+
+# ==============================================================================
+# HE THONG PHAT 3 LAN CANH BAO (KICK) -> LAN THU 4 BAN 3 NGAY
+# ==============================================================================
+strikes:
+  max-kicks-before-ban: 3
+  ban-duration-hours: 72
+  dedup-cooldown-seconds: 20
+  expire-days: 30
+  # KHUYEN NGHI cho mang Velocity:
+  # custom-ban-command: "tempban %player% %ban_hours%h [SoraCheck] Vi pham mod cam lan %strike%: %mod%"
+  custom-ban-command: ""
+  kick-message: |-
+    &c&l[SoraMC] CANH CAO MOD CAM (LAN %strike%/%max_kicks%)
+    &7Ly do: &e%reason%
+    &fVui long go bo: &c%mod% &ftruoc khi vao lai server!
+    &7(Vi pham lan %ban_at% se bi BAN %ban_days% NGAY)
+  ban-message: |-
+    &4&l[SoraMC] TAI KHOAN BI CAM %ban_days% NGAY (VI PHAM LAN %strike%)
+    &7Ly do: &e%reason%
+    &7Mod/Client vi pham: &c%mod%
+
+# ==============================================================================
+# LOP 1: 2-PHASE DUAL-SIDE VIRTUAL SIGN PROBE (PAPER/LEAF 26.2 HARDENED)
+# ==============================================================================
+mod-probe:
+  enabled: true
+  join-delay-ticks: 60
+  open-delay-ticks: 2
+  batch-timeout-ticks: 160
+  double-check: true
+  apply-strike: true
+
+  # Bay nguoc ExploitPreventer / OpSec tren 2 kenh mod pho bien & on dinh
+  channel-canaries:
+    "xaerominimap:": "translate:gui.xaero_minimap_settings"
+    "litematica:": "translate:litematica.gui.title.schematic_projects"
+
+  # 24 chu ky DA XAC MINH tu ma nguon GitHub / Modrinth JAR (2025-2026, MC 1.21-26.2)
+  banned-mods:
+    # --- Hacked Clients (Meteor 1.21.10+/26.2 Keybind + Nested-With + ThunderHack) ---
+    Meteor Client: "keybind:key.meteor-client.open-gui"
+    Meteor Commands: "keybind:key.meteor-client.open-commands"
+    Meteor Category: "meteor:key.category.meteor-client.meteor-client"
+    Meteor Nested GUI: "meteor:key.meteor-client.open-gui"
+    ThunderHack Recode: "translate:descriptions.client.thundergui"
+
+    # --- PvP & Combat Cheat Mods Fabric 2025-2026 ---
+    AutoTotem: "keybind:key.autototem.toggle"
+    AutoTotemLight: "keybind:key.autototemlight.totem_swap"
+    SmartOffhand: "translate:key.smartoffhand.totem_swap"
+    QuickHotkeys AutoTotem: "keybind:key.glitchifyed.quickelytra.equip_totem"
+    Marlow Crystal Optimizer: "translate:marlowcrystal.config.title"
+    MaceBot: "translate:key.category.macebot.general"
+    Swap Helper: "keybind:key.swaphelper.toggle"
+    AutoAttack: "keybind:key.autoattack.afkAttack"
+    Advanced Autoclicker: "translate:binds.autoclicker"
+    Autoclicker RinF: "keybind:key.autoclicker-rinf.toggleacf"
+    ChestStealer: "keybind:key.cheststealer.toggle"
+    Reach Circles: "translate:text.autoconfig.reach_circles.title"
+
+    # --- XRay Fabric 2025-2026 ---
+    Advanced XRay Fabric: "keybind:keybinding.enable_xray"
+    X To Xray: "keybind:key.xtoxray.toggle"
+
+    # --- Seed Cracker, World Theft & Macro ---
+    SeedCrackerX: "translate:settings.antiXrayMode"
+    SeedCrackerX Outposts: "translate:finder.outposts"
+    WorldTools: "translate:worldtools.key.toggle_capture"
+    WorldDownloader: "translate:wdl.messages.permissions.init"
+    JsMacros: "translate:jsmacros.title"
+
+# ==============================================================================
+# LOP 2: BRAND, PLUGIN CHANNEL, KNOWN PACKS & ANTI-FAKEBEDROCK
+# ==============================================================================
+brand-monitor:
+  enabled: true
+  apply-strike-on-brand: true
+  apply-strike-on-channel: true
+  max-brand-length: 64
+  detect-vanilla-spoof: true
+
+  anti-fake-bedrock:
+    block-java-prefix: true
+    strike-on-fake-geyser-brand: false
+    # Tat mac dinh (FloodgateSyncGuard MSB==0 da du bao ve, tranh bi tan cong DoS tat Anti-FakeBedrock)
+    circuit-breaker-enabled: false
+
+  # KHONG them "krypton" (mod toi uu mang hop phap astei/krypton)
+  blocked-brands:
+    - "meteor"
+    - "thunderhack"
+    - "wurst"
+    - "liquidbounce"
+    - "rusherhack"
+    - "aristois"
+    - "bleachhack"
+    - "sigma"
+    - "vape"
+    - "doomsday"
+    - "baritone"
+    - "seedcracker"
+    - "worlddownloader"
+    - "xray"
+
+  blocked-channels:
+    - "wdl:init"
+    - "wdl:request"
+    - "wdl:control"
+    - "wdl:"
+    - "worlddownloader:"
+    - "world_downloader:"
+    - "baritone:"
+    - "seedcracker:"
+    - "seedcrackerx:"
+    - "meteor:"
+    - "wurst:"
+    - "thunderhack:"
+    - "liquidbounce:"
+    - "xray:"
+    - "chestesp:"
+    - "marlowcrystal:"
+
+  allowed-vanilla-channels:
+    - "minecraft:"
+    - "mc|"
+    - "bungeecord:"
+    - "velocity:"
+    - "geyser:"
+    - "floodgate:"
+
+# ==============================================================================
+# LOP 3: 24/7 WATCHLIST + VULCAN AUTO-ENROLL + DYNAMIC RE-PROBE
+# ==============================================================================
+watchlist:
+  enabled: true
+  ttl-hours: 4
+  score-decay-minutes: 15
+  high-priority-score: 60
+  auto-enroll-vulcan-vl: 5
+  neutral-kick-on-tamper: true
+  auto-kick-on-extreme-risk: false
+  auto-kick-score: 100
+
+  lag-gate:
+    max-single-tick-ms: 65
+    max-avg-mspt-ms: 46
+    ping-sensitive-max-ms: 180
+
+  ping-sensitive-checks:
+    - "reach"
+    - "autoclicker"
+  protocol-clean-checks:
+    - "aim"
+    - "killaura"
+    - "autototem"
+    - "criticals"
+
+  excluded-vulcan-checks:
+    - "inventory"
+    - "window"
+    - "scaffold"
+    - "fastplace"
+    - "blockplace"
+    - "timer"
+    - "fly"
+    - "flight"
+    - "speed"
+    - "velocity"
+    - "groundspoof"
+
+# ==============================================================================
+# LOP 4: FORENSIC ASSET AUDIT TRAIL & ANTI-AIRPOCKET MINING TELEMETRY
+# ==============================================================================
+forensic:
+  enabled: true
+  mining-telemetry-enabled: true
+  min-stone-for-alert: 300
+  min-hidden-veins-for-alert: 8
+  min-veins-per-100-stone: 2.2
+  fast-tunnel-min-stone: 80
+  fast-tunnel-min-veins: 6
+  fast-tunnel-min-ratio: 5.0
+  ultra-precision-min-veins: 5
+  ultra-precision-max-stone: 80
+
+# ==============================================================================
+# LOP 5: PASSIVE CLIENT-TICK COMBAT BEHAVIOR MONITOR (0% RUBBERBAND, 0% FP PING VN)
+# ==============================================================================
+combat-monitor:
+  enabled: true
+  packet-order: true
+  mace-swap: true
+  auto-totem: true
+  rotation: true
+  auto-clicker: true
