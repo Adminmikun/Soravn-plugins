@@ -1,0 +1,323 @@
+# ============================================================
+# SoraChatGames - Kho Vật Phẩm Giá Trị (Hiếm -> Sử Thi -> Cực Hiếm)
+# TUYỆT ĐỐI KHÔNG CẤP PLAYERPOINTS | KHÔNG CẤP KHOÁNG SẢN THÔ | KHÔNG ITEM RÁC
+# Nếu túi đồ đầy, vật phẩm (kèm nguyên vẹn toàn bộ phù phép) tự động cất vào /cg claim!
+# ============================================================
+
+item-pools:
+  # 1) KHO HIẾM (RARE) - Quay 1-trong-2 (Tiền HOẶC Vật Phẩm): Thường (30%/20%/15%), Bạc (35%/25%/15%), Vàng Top 2-3 (30%/20%), Độc Đắc Top 3 (25%)
+  rare:
+    golden_apple:
+      weight: 20
+      material: GOLDEN_APPLE
+      amount: 4
+      display-name: "<gold>Táo Vàng SoraMC</gold>"
+      lore:
+        - "<gray>Quà Hiếm từ SoraChatGames</gray>"
+
+    exp_bottle:
+      weight: 18
+      material: EXPERIENCE_BOTTLE
+      amount: 32
+      display-name: "<green>Bình Kinh Nghiệm Tinh Khiết</green>"
+      lore:
+        - "<gray>Quà Hiếm từ SoraChatGames</gray>"
+
+    totem_rare:
+      weight: 12
+      material: TOTEM_OF_UNDYING
+      amount: 1
+      display-name: "<gold><bold>Vật Tổ Bất Tử</bold></gold>"
+      lore:
+        - "<gray>Quà Hiếm từ SoraChatGames</gray>"
+
+    shulker_shell_rare:
+      weight: 10
+      material: SHULKER_SHELL
+      amount: 1
+      display-name: "<light_purple>Mảnh Vỏ Shulker</light_purple>"
+      lore:
+        - "<gray>Quà Hiếm từ SoraChatGames</gray>"
+
+    book_efficiency_4:
+      weight: 8
+      material: ENCHANTED_BOOK
+      amount: 1
+      display-name: "<aqua>Sách Phù Phép: Hiệu Suất IV</aqua>"
+      lore:
+        - "<gray>Quà Hiếm từ SoraChatGames</gray>"
+      enchantments:
+        efficiency: 4
+
+    book_unbreaking_3:
+      weight: 8
+      material: ENCHANTED_BOOK
+      amount: 1
+      display-name: "<aqua>Sách Phù Phép: Bền Bỉ III</aqua>"
+      lore:
+        - "<gray>Quà Hiếm từ SoraChatGames</gray>"
+      enchantments:
+        unbreaking: 3
+
+    book_protection_4:
+      weight: 8
+      material: ENCHANTED_BOOK
+      amount: 1
+      display-name: "<aqua>Sách Phù Phép: Bảo Vệ IV</aqua>"
+      lore:
+        - "<gray>Quà Hiếm từ SoraChatGames</gray>"
+      enchantments:
+        protection: 4
+
+    book_fortune_3:
+      weight: 6
+      material: ENCHANTED_BOOK
+      amount: 1
+      display-name: "<aqua>Sách Phù Phép: Gia Tài III</aqua>"
+      lore:
+        - "<gray>Quà Hiếm từ SoraChatGames</gray>"
+      enchantments:
+        fortune: 3
+
+    book_looting_3:
+      weight: 5
+      material: ENCHANTED_BOOK
+      amount: 1
+      display-name: "<aqua>Sách Phù Phép: Nhặt Nhạnh III</aqua>"
+      lore:
+        - "<gray>Quà Hiếm từ SoraChatGames</gray>"
+      enchantments:
+        looting: 3
+
+    book_silk_touch:
+      weight: 5
+      material: ENCHANTED_BOOK
+      amount: 1
+      display-name: "<aqua>Sách Phù Phép: Chạm Mềm</aqua>"
+      lore:
+        - "<gray>Quà Hiếm từ SoraChatGames</gray>"
+      enchantments:
+        silk_touch: 1
+
+  # 2) KHO SỬ THI / RẤT HIẾM (EPIC) - Quay 1-trong-2 (Tiền HOẶC Vật Phẩm): Vàng Top 1 (45% Vật Phẩm / 55% Tiền) & Độc Đắc Top 2 (35% Vật Phẩm / 65% Tiền)
+  epic:
+    diamond_pickaxe_max:
+      weight: 16
+      material: DIAMOND_PICKAXE
+      amount: 1
+      display-name: "<aqua><bold>★ Cuốc Kim Cương Full Enchant</bold></aqua>"
+      lore:
+        - "<yellow>Quà Sử Thi từ SoraChatGames</yellow>"
+      enchantments:
+        efficiency: 5
+        unbreaking: 3
+        fortune: 3
+        mending: 1
+
+    diamond_sword_max:
+      weight: 14
+      material: DIAMOND_SWORD
+      amount: 1
+      display-name: "<aqua><bold>★ Kiếm Kim Cương Full Enchant</bold></aqua>"
+      lore:
+        - "<yellow>Quà Sử Thi từ SoraChatGames</yellow>"
+      enchantments:
+        sharpness: 5
+        unbreaking: 3
+        looting: 3
+        sweeping_edge: 3
+        fire_aspect: 2
+        mending: 1
+
+    diamond_axe_max:
+      weight: 12
+      material: DIAMOND_AXE
+      amount: 1
+      display-name: "<aqua><bold>★ Rìu Kim Cương Full Enchant</bold></aqua>"
+      lore:
+        - "<yellow>Quà Sử Thi từ SoraChatGames</yellow>"
+      enchantments:
+        efficiency: 5
+        unbreaking: 3
+        sharpness: 5
+        mending: 1
+
+    diamond_shovel_max:
+      weight: 10
+      material: DIAMOND_SHOVEL
+      amount: 1
+      display-name: "<aqua><bold>★ Xẻng Kim Cương Full Enchant</bold></aqua>"
+      lore:
+        - "<yellow>Quà Sử Thi từ SoraChatGames</yellow>"
+      enchantments:
+        efficiency: 5
+        unbreaking: 3
+        silk_touch: 1
+        mending: 1
+
+    netherite_upgrade:
+      weight: 14
+      material: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+      amount: 1
+      display-name: "<dark_red><bold>Khuôn Nâng Cấp Netherite</bold></dark_red>"
+      lore:
+        - "<yellow>Quà Sử Thi từ SoraChatGames</yellow>"
+
+    book_mending:
+      weight: 14
+      material: ENCHANTED_BOOK
+      amount: 1
+      display-name: "<gold><bold>Sách Phù Phép: Vá Lỗi (Mending)</bold></gold>"
+      lore:
+        - "<yellow>Quà Sử Thi từ SoraChatGames</yellow>"
+      enchantments:
+        mending: 1
+
+    enchanted_golden_apple_epic:
+      weight: 10
+      material: ENCHANTED_GOLDEN_APPLE
+      amount: 1
+      display-name: "<light_purple><bold>Táo Vàng Phù Phép</bold></light_purple>"
+      lore:
+        - "<yellow>Quà Sử Thi từ SoraChatGames</yellow>"
+
+    shulker_shell_epic:
+      weight: 10
+      material: SHULKER_SHELL
+      amount: 2
+      display-name: "<light_purple><bold>Mảnh Vỏ Shulker</bold></light_purple>"
+      lore:
+        - "<yellow>Quà Sử Thi từ SoraChatGames</yellow>"
+
+  # 3) KHO CỰC HIẾM (MYTHIC) - Quay 1-trong-2 (Tiền HOẶC Vật Phẩm): ★ ĐỘC ĐẮC Top 1 (50% Vật Phẩm / 50% Tiền; cooldown 12 ván, tối đa 3 lần/ngày)
+  mythic:
+    netherite_pickaxe_fortune:
+      weight: 18
+      material: NETHERITE_PICKAXE
+      amount: 1
+      display-name: "<light_purple><bold>★ Cuốc Netherite Gia Tài (Full Enchant)</bold></light_purple>"
+      lore:
+        - "<gold>Cực phẩm Độc Đắc SoraChatGames</gold>"
+      enchantments:
+        efficiency: 5
+        unbreaking: 3
+        fortune: 3
+        mending: 1
+
+    netherite_pickaxe_silk:
+      weight: 14
+      material: NETHERITE_PICKAXE
+      amount: 1
+      display-name: "<light_purple><bold>★ Cuốc Netherite Chạm Mềm (Full Enchant)</bold></light_purple>"
+      lore:
+        - "<gold>Cực phẩm Độc Đắc SoraChatGames</gold>"
+      enchantments:
+        efficiency: 5
+        unbreaking: 3
+        silk_touch: 1
+        mending: 1
+
+    netherite_sword_max:
+      weight: 16
+      material: NETHERITE_SWORD
+      amount: 1
+      display-name: "<light_purple><bold>★ Kiếm Netherite Trạng Nguyên (Full Enchant)</bold></light_purple>"
+      lore:
+        - "<gold>Cực phẩm Độc Đắc SoraChatGames</gold>"
+      enchantments:
+        sharpness: 5
+        unbreaking: 3
+        looting: 3
+        sweeping_edge: 3
+        fire_aspect: 2
+        mending: 1
+
+    netherite_axe_max:
+      weight: 14
+      material: NETHERITE_AXE
+      amount: 1
+      display-name: "<light_purple><bold>★ Rìu Netherite Full Enchant</bold></light_purple>"
+      lore:
+        - "<gold>Cực phẩm Độc Đắc SoraChatGames</gold>"
+      enchantments:
+        efficiency: 5
+        unbreaking: 3
+        sharpness: 5
+        mending: 1
+
+    heavy_core:
+      weight: 12
+      material: HEAVY_CORE
+      amount: 1
+      display-name: "<light_purple><bold>★ Lõi Nặng (Heavy Core)</bold></light_purple>"
+      lore:
+        - "<gold>Nguyên liệu chế tạo Chùy Mace 1.21+</gold>"
+        - "<gray>Cực phẩm Độc Đắc SoraChatGames</gray>"
+
+    nether_star:
+      weight: 10
+      material: NETHER_STAR
+      amount: 1
+      display-name: "<yellow><bold>★ Sao Địa Ngục</bold></yellow>"
+      lore:
+        - "<gold>Cực phẩm Độc Đắc SoraChatGames</gold>"
+
+    enchanted_golden_apple_mythic:
+      weight: 8
+      material: ENCHANTED_GOLDEN_APPLE
+      amount: 2
+      display-name: "<light_purple><bold>★ Táo Vàng Phù Phép</bold></light_purple>"
+      lore:
+        - "<gold>Cực phẩm Độc Đắc SoraChatGames</gold>"
+
+    # Cánh Cứng Elytra tỉ lệ thấp (8% trong kho mythic, tức ~4% mỗi lần nổ Độc Đắc do Top 1 có 50% vào kho mythic -> cực kỳ quý hiếm, giữ giá trị End City)
+    elytra_mythic:
+      weight: 8
+      material: ELYTRA
+      amount: 1
+      display-name: "<gradient:#ffd166:#ff6b6b><bold>★ Cánh Cứng Elytra Trạng Nguyên</bold></gradient>"
+      lore:
+        - "<gold>Cực phẩm siêu hiếm (tỉ lệ thấp) từ SoraChatGames</gold>"
+      enchantments:
+        unbreaking: 3
+        mending: 1
+
+# Vật phẩm dự phòng
+fallback-item-reward:
+  material: GOLDEN_APPLE
+  amount: 4
+  display-name: "<gold>Táo Vàng SoraMC</gold>"
+  lore:
+    - "<gray>Quà từ SoraChatGames</gray>"
+
+# Phần thưởng Top 1-3 Bảng Trạng Nguyên Tuần (nhận qua /cg claim)
+weekly-top-rewards:
+  1:
+    money: 500000.0
+    item:
+      material: NETHERITE_PICKAXE
+      amount: 1
+      display-name: "<gold><bold>★ Bảo Vật Trạng Nguyên Tuần</bold></gold>"
+      lore:
+        - "<yellow>Vinh danh Top #1 Bảng Trạng Nguyên SoraMC</yellow>"
+      enchantments:
+        efficiency: 5
+        unbreaking: 3
+        fortune: 3
+        mending: 1
+  2:
+    money: 300000.0
+    item:
+      material: ENCHANTED_GOLDEN_APPLE
+      amount: 2
+      display-name: "<aqua><bold>★ Ấn Ký Bảng Nhãn Tuần</bold></aqua>"
+      lore:
+        - "<gray>Vinh danh Top #2 Bảng Trạng Nguyên SoraMC</gray>"
+  3:
+    money: 150000.0
+    item:
+      material: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+      amount: 1
+      display-name: "<green><bold>★ Ấn Ký Thám Hoa Tuần</bold></green>"
+      lore:
+        - "<gray>Vinh danh Top #3 Bảng Trạng Nguyên SoraMC</gray>"

@@ -1,0 +1,178 @@
+# ============================================================
+# SoraChatGames - Cấu hình chính (Leaf / Paper 1.21+ / Java 25)
+# Chu kỳ: 6 phút/lần (360s) | Thưởng TIỀN (50000 - 500000 tiền) HOẶC VẬT PHẨM (Hiếm -> Cực Hiếm)
+# TUYỆT ĐỐI KHÔNG CẤP PLAYERPOINTS | Chặn tối đa 1 tài khoản / 1 IP mỗi ván
+# ============================================================
+
+timezone: "Asia/Ho_Chi_Minh"
+
+scheduler:
+  automatic-games: true
+  # Khoảng cách giữa các ván tự động (giây). 360s = 6 phút
+  interval-seconds: 360
+  # Số người chơi active tối thiểu để tự động mở ván
+  min-players-item: 3
+  # Số phút không tương tác sẽ bị coi là AFK khi đếm người chơi active
+  activity-window-minutes: 5
+
+# Hệ thống bậc giải thưởng: mỗi người thắng quay nhận TIỀN HOẶC VẬT PHẨM (1 trong 2, không cộng dồn)
+# - item-chance: xác suất Top 1 nhận Vật phẩm (phần còn lại 1 - item-chance nhận Tiền)
+# - top2-item-chance / top3-item-chance: xác suất Top 2 / Top 3 nhận Vật phẩm (phần còn lại nhận Tiền giảm dần)
+money-reward:
+  enabled: true
+  tiers:
+    common:
+      display-name: "<green>Thường</green>"
+      weight: 72
+      min-money: 50000.0
+      max-money: 80000.0
+      money-step: 10000.0
+      top2-ratio: 0.35
+      top3-ratio: 0.15
+      # Top 1: 70% nhận 50000-80000 tiền HOẶC 30% nhận 1 vật phẩm kho "rare"
+      item-chance: 0.30
+      item-pool: "rare"
+      top2-item-chance: 0.20
+      top2-item-pool: "rare"
+      top3-item-chance: 0.15
+      top3-item-pool: "rare"
+      cooldown-rounds: 0
+      max-per-day: 0
+      min-players: 1
+
+    silver:
+      display-name: "<aqua>Bạc</aqua>"
+      weight: 20
+      min-money: 100000.0
+      max-money: 160000.0
+      money-step: 10000.0
+      top2-ratio: 0.35
+      top3-ratio: 0.15
+      # Top 1: 65% nhận 100000-160000 tiền HOẶC 35% nhận 1 vật phẩm kho "rare"
+      item-chance: 0.35
+      item-pool: "rare"
+      top2-item-chance: 0.25
+      top2-item-pool: "rare"
+      top3-item-chance: 0.15
+      top3-item-pool: "rare"
+      cooldown-rounds: 1
+      max-per-day: 0
+      min-players: 1
+
+    gold:
+      display-name: "<gold><bold>Vàng</bold></gold>"
+      weight: 6
+      min-money: 220000.0
+      max-money: 320000.0
+      money-step: 20000.0
+      top2-ratio: 0.35
+      top3-ratio: 0.15
+      # Top 1: 55% nhận 220000-320000 tiền HOẶC 45% nhận 1 vật phẩm kho "epic" (Công cụ Kim Cương Full Enchant / Sách Mending...)
+      item-chance: 0.45
+      item-pool: "epic"
+      top2-item-chance: 0.30
+      top2-item-pool: "rare"
+      top3-item-chance: 0.20
+      top3-item-pool: "rare"
+      # Khóa ván Vàng trong 4 ván tiếp theo (24 phút) để không nổ liên tiếp
+      cooldown-rounds: 4
+      max-per-day: 0
+      min-players: 3
+
+    jackpot:
+      display-name: "<light_purple><bold>★ ĐỘC ĐẮC</bold></light_purple>"
+      weight: 2
+      min-money: 400000.0
+      max-money: 500000.0
+      money-step: 50000.0
+      top2-ratio: 0.30
+      top3-ratio: 0.15
+      # Top 1: 50% nhận 400000-500000 tiền HOẶC 50% nhận 1 vật phẩm kho "mythic" (Công cụ Netherite Full Enchant / Elytra 8%...)
+      item-chance: 0.50
+      item-pool: "mythic"
+      top2-item-chance: 0.35
+      top2-item-pool: "epic"
+      top3-item-chance: 0.25
+      top3-item-pool: "rare"
+      # Khóa Độc Đắc 12 ván (72 phút) và tối đa 3 lần/ngày toàn server để giữ kinh tế bền vững
+      cooldown-rounds: 12
+      max-per-day: 3
+      min-players: 3
+
+  # Các giới hạn chống lạm phát tùy chọn (đặt 0 = không giới hạn)
+  global-daily-cap: 0.0
+  max-wins-per-player-per-day: 0
+  max-wins-per-ip-per-day: 0
+  min-playtime-minutes: 0
+
+# Cài đặt chung cho lối chơi (chat thẳng như bình thường)
+gameplay:
+  # Mặc định tối đa bao nhiêu người thắng mỗi ván (3 = Top 1-2-3 thưởng giảm dần)
+  max-winners-per-round: 3
+  # Tùy chỉnh riêng từng chế độ: 3 = Top 1-2-3 thưởng giảm dần, 1 = chỉ duy nhất 1 người nhanh nhất
+  max-winners-per-mode:
+    MULTIPLE_CHOICE: 3
+    MATH: 3
+    TRIVIA: 3
+    FILL_BLANK: 3
+    WORD_MATCH: 3
+    UNSCRAMBLE: 1
+    REACTION: 1
+  # Sau khi có Top 1 (ở các chế độ Top 1-3), mở thêm tối đa bao nhiêu giây cho Top 2-3 về đích
+  top-winners-window-seconds: 12
+  # Bắt buộc mỗi IP chỉ tối đa 1 tài khoản được nhận thưởng trong cùng 1 ván (chặn 2-3 acc clone cùng IP)
+  one-winner-per-ip-per-round: true
+  # Trễ thông báo chốt ván bao nhiêu tick (2-3 ticks)
+  win-announce-delay-ticks: 2
+  # Multiple Choice: giới hạn tối đa số lượt đoán mỗi người trong 1 ván (1 = chống spam A B C D)
+  multiple-choice-max-attempts: 1
+  # Cooldown đoán sai (mili-giây) áp dụng cho các chế độ nhiều lượt thử
+  wrong-answer-cooldown-ms: 1500
+  # Thời lượng mặc định (giây) của từng chế độ
+  timeouts:
+    MULTIPLE_CHOICE: 35
+    MATH: 40
+    TRIVIA: 45
+    FILL_BLANK: 40
+    WORD_MATCH: 35
+    UNSCRAMBLE: 45
+    REACTION: 25
+  # Trọng số ưu tiên trong chu kỳ xoay vòng KHÔNG LẶP chế độ (mỗi lần 1 loại câu hỏi khác nhau; đặt 0 để tắt chế độ)
+  weights:
+    MULTIPLE_CHOICE: 24
+    MATH: 20
+    TRIVIA: 20
+    FILL_BLANK: 14
+    WORD_MATCH: 10
+    UNSCRAMBLE: 7
+    REACTION: 5
+
+# Trải nghiệm người chơi (tối ưu Chill Survival & Bedrock Mobile)
+ux:
+  actionbar-countdown: true
+  sound:
+    enabled: true
+    start: "block.amethyst_block.chime"
+    win: "entity.experience_orb.pickup"
+    timeout: "block.note_block.bass"
+    volume: 0.35
+    pitch: 1.1
+
+# Chống bot thực dụng (chỉ cảnh báo staff có quyền sorachatgames.alert, không tự ban)
+anti-bot:
+  enabled: true
+  multiple-choice-min-ms: 250
+  typing-base-ms: 450
+  typing-per-char-ms: 55
+
+# Bộ sinh câu hỏi AI theo lô (TẮT mặc định - chỉ chạy khi admin gõ /cg ai generate)
+ai-generator:
+  enabled: false
+  api-url: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+  api-key: "PUT_YOUR_API_KEY_HERE"
+  model: "gemini-2.5-flash"
+  batch-size: 30
+  timeout-seconds: 45
+  write-to-staging: true
+
+debug: false

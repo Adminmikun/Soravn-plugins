@@ -1,0 +1,85 @@
+# ============================================================
+# SoraChatGames - Tin nhắn tiếng Việt (MiniMessage, tối ưu Mobile)
+# ============================================================
+
+prefix: "<gradient:#ffd166:#ff9f1c><bold>SoraGame</bold></gradient> <dark_gray>»</dark_gray> "
+
+no-permission: "<red>Bạn không có quyền sử dụng lệnh này.</red>"
+player-only: "<red>Lệnh này chỉ dành cho người chơi trong game.</red>"
+reloaded: "<green>Đã tải lại toàn bộ cấu hình SoraChatGames an toàn!</green>"
+reload-failed: "<red>Lỗi cú pháp YAML khi reload! Giữ nguyên cấu hình cũ. Xem console để biết chi tiết.</red>"
+
+toggle-off: "<yellow>Bạn đã <red>TẮT</red> thông báo và tham gia SoraChatGames.</yellow>"
+toggle-on: "<yellow>Bạn đã <green>BẬT</green> lại SoraChatGames.</yellow>"
+
+game-already-running: "<red>Đang có một ván minigame diễn ra rồi!</red>"
+game-started: "<green>Đã bắt đầu ván <yellow>{mode}</yellow>!</green>"
+game-stopped: "<yellow>Đã dừng ván minigame hiện tại.</yellow>"
+no-active-game: "<gray>Hiện không có ván minigame nào đang chạy.</gray>"
+unknown-mode: "<red>Không tìm thấy chế độ: <white>{mode}</white>. Chế độ hợp lệ: {modes}</red>"
+
+# Khung câu hỏi gọn gàng (<= 24 ký tự đường kẻ, không vỡ trên Bedrock Mobile)
+round-start: |
+  <dark_gray>────</dark_gray> <gold><bold>{title}</bold></gold> <dark_gray>[</dark_gray>{tier}<dark_gray>]</dark_gray> <dark_gray>────</dark_gray>
+  {prompt}
+  <gray>Giải Top 1:</gray> {prize} <dark_gray>|</dark_gray> <white>{slots_note}</white> <dark_gray>|</dark_gray> <yellow>{timeout}s</yellow>
+
+round-hint: "<yellow>[Gợi ý]</yellow> <white>{hint}</white>"
+
+round-winner-locked: "<green><bold>✔</bold> Bạn đã trả lời chính xác hạng <gold>#{rank}</gold> trong <aqua>{time}s</aqua>! Chờ chốt Top để nhận thưởng.</green>"
+round-slot-top1-taken: "<yellow>»</yellow> <white>{player}</white> <green>đã trả lời chính xác và nhanh nhất trong</green> <aqua>{time}s</aqua><gray>! Còn</gray> <green>{remaining}</green> <gray>suất nhận thưởng!</gray>"
+round-slot-taken: "<yellow>»</yellow> <white>{player}</white> <gray>đã chốt</gray> <gold>Top #{rank}</gold> <gray>trong</gray> <aqua>{time}s</aqua><gray>! Còn</gray> <green>{remaining}</green> <gray>suất nhận thưởng!</gray>"
+round-already-won: "<gray>Bạn đã trả lời đúng ở ván này rồi, chờ chốt ván nhé!</gray>"
+round-ip-limit: "<red>IP của bạn đã có tài khoản nhận thưởng ở ván này rồi!</red>"
+
+round-summary-header: "<green><bold>✔ Kết thúc ván</bold></green> <dark_gray>[</dark_gray>{tier}<dark_gray>]</dark_gray><green>!</green> <gray>Đáp án đúng:</gray> <white>{answer}</white>"
+round-summary-top1-money: "<gold>Top #1</gold> <yellow>{player}</yellow> <green>đã trả lời chính xác và nhanh nhất trong</green> <aqua>{time}s</aqua> <dark_gray>»</dark_gray> <gold><bold>+{money} tiền</bold></gold>"
+round-summary-money-line: "<gold>Top #{rank}</gold> <yellow>{player}</yellow> <gray>trả lời chính xác trong</gray> <aqua>{time}s</aqua> <dark_gray>»</dark_gray> <gold><bold>+{money} tiền</bold></gold>"
+round-summary-top1-item: "<gold>Top #1</gold> <yellow>{player}</yellow> <green>đã trả lời chính xác và nhanh nhất trong</green> <aqua>{time}s</aqua> <dark_gray>»</dark_gray> <aqua><bold>{item}</bold></aqua>"
+round-summary-item-line: "<gold>Top #{rank}</gold> <yellow>{player}</yellow> <gray>trả lời chính xác trong</gray> <aqua>{time}s</aqua> <dark_gray>»</dark_gray> <aqua><bold>{item}</bold></aqua>"
+round-summary-stored-money-line: "<gold>Top #{rank}</gold> <yellow>{player}</yellow> <gray>trả lời chính xác trong</gray> <aqua>{time}s</aqua> <dark_gray>»</dark_gray> <gold>+{money} tiền</gold> <dark_gray>(/cg claim)</dark_gray>"
+round-summary-denied-line: "<gold>Top #{rank}</gold> <yellow>{player}</yellow> <gray>trả lời chính xác trong</gray> <aqua>{time}s</aqua> <dark_gray>({reason})</dark_gray>"
+
+round-timeout: "<red><bold>✘</bold> Hết giờ!</red> <gray>Đáp án đúng là: <white>{answer}</white></gray>"
+
+actionbar-timer: "<gold>{title}</gold> <dark_gray>|</dark_gray> <yellow>{seconds}s</yellow>"
+
+mc-already-tried: "<red>Bạn đã dùng hết lượt chọn ở câu trắc nghiệm này rồi!</red>"
+wrong-cooldown: "<gray>Chờ một chút trước khi đoán tiếp nhé.</gray>"
+
+inventory-full-stored: "<yellow>Túi đồ đầy! Phần thưởng <aqua>{item}</aqua> đã được cất vào <green>/cg claim</green>.</yellow>"
+claim-empty: "<gray>Bạn không có phần thưởng nào đang chờ nhận.</gray>"
+claim-success: "<green>Đã nhận thành công <yellow>{count}</yellow> phần thưởng từ hòm chờ!</green>"
+claim-need-space: "<red>Túi đồ của bạn đang đầy! Hãy dọn ít nhất 1 ô trống rồi gõ lại <yellow>/cg claim</yellow>.</red>"
+claim-in-progress: "<gray>Đang xử lý nhận thưởng, vui lòng chờ giây lát...</gray>"
+claim-money-line: "<gold>+{money} tiền</gold>"
+claim-item-line: "<aqua>{item}</aqua>"
+
+weekly-reset-broadcast: "<gold><bold>★ Bảng Trạng Nguyên Tuần SoraMC đã chốt!</bold></gold> <yellow>Trạng Nguyên, Bảng Nhãn & Thám Hoa hãy gõ <green>/cg claim</green> nhận thưởng nhé!</yellow>"
+
+staff-bot-alert: "<red>[Cảnh báo Bot]</red> <yellow>{player}</yellow> giải <aqua>{mode}</aqua> chỉ trong <red>{ms}ms</red> (<gray>{answer}</gray>)."
+
+tops-header: "<dark_gray>────</dark_gray> <gold><bold>★ {board_title}</bold></gold> <dark_gray>────</dark_gray>"
+tops-line: "<gold>#{rank}</gold> <dark_gray>[</dark_gray>{scholar_title}<dark_gray>]</dark_gray> <yellow>{player}</yellow> <dark_gray>-</dark_gray> <green>{metric}</green>"
+tops-empty: "<gray>Chưa có sĩ tử nào ghi danh trên bảng vàng.</gray>"
+tops-footer: "<dark_gray>Gõ <yellow>/cg top</yellow> để mở GUI hoặc <yellow>/cg tops alltime</yellow> / <yellow>/cg tops fastest</yellow></dark_gray>"
+
+stats-view: |
+  <dark_gray>────</dark_gray> <gold><bold>Hồ Sơ Sĩ Tử SoraGame</bold></gold> <dark_gray>────</dark_gray>
+  <gray>Danh hiệu hiện tại:</gray> {scholar_title}
+  <gray>Tổng số lần thắng:</gray> <yellow>{wins}</yellow>
+  <gray>Thắng tuần này:</gray> <green>{weekly_wins}</green>
+  <gray>Kỷ lục nhanh nhất:</gray> <aqua>{best_time}</aqua>
+  <gray>Quà chờ nhận:</gray> <light_purple>{pending}</light_purple> <dark_gray>(/cg claim)</dark_gray>
+
+help: |
+  <dark_gray>────</dark_gray> <gold><bold>SoraChatGames</bold></gold> <dark_gray>────</dark_gray>
+  <yellow>/cg top</yellow> <gray>- Mở GUI Bảng Trạng Nguyên</gray>
+  <yellow>/cg tops [weekly|alltime|fastest]</yellow> <gray>- Xem Bảng Trạng Nguyên trong chat</gray>
+  <yellow>/cg claim</yellow> <gray>- Nhận thưởng tiền & vật phẩm đang chờ</gray>
+  <yellow>/cg stats</yellow> <gray>- Xem hồ sơ sĩ tử cá nhân</gray>
+  <yellow>/cg toggle</yellow> <gray>- Tắt/bật thông báo game</gray>
+  <yellow>/cg start <chế_độ> [bậc]</yellow> <gray>- (Admin) Mở ván ngay</gray>
+  <yellow>/cg stop</yellow> <gray>- (Admin) Dừng ván hiện tại</gray>
+  <yellow>/cg reload</yellow> <gray>- (Admin) Tải lại cấu hình</gray>
+  <yellow>/cg ai generate <chế_độ> <số_lượng> [chủ_đề]</yellow> <gray>- (Admin) Sinh câu hỏi AI</gray>

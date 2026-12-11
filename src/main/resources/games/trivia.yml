@@ -1,0 +1,667 @@
+# ============================================================
+# Trivia (Hỏi đáp ngắn đa môn học THCS/THPT & SoraMC)
+# Hỗ trợ nhiều đáp án đồng nghĩa và ignore-diacritics từng câu.
+# ============================================================
+
+questions:
+  # --- SORAMC (8 câu) ---
+  - category: "SoraMC"
+    question: "Trên SoraMC, lệnh nào dùng để dịch chuyển ngẫu nhiên trong Overworld? (chat tên lệnh, không gõ dấu /)"
+    answers: ["rtp", "sorartp"]
+    ignore-diacritics: true
+
+  - category: "SoraMC"
+    question: "Trên SoraMC, lệnh nào mở chợ đấu giá người chơi? (chat tên lệnh, không gõ dấu /)"
+    answers: ["ah", "auctionhouse"]
+    ignore-diacritics: true
+
+  - category: "SoraMC"
+    question: "Trên SoraMC, muốn ngồi thư giãn ở bất kỳ đâu thì gõ lệnh gì? (chat tên lệnh, không gõ dấu /)"
+    answers: ["sit", "gsit"]
+    ignore-diacritics: true
+
+  - category: "SoraMC"
+    question: "Trên SoraMC, lệnh nào để mua phù phép tùy biến bằng tiền? (chat tên lệnh, không gõ dấu /)"
+    answers: ["enchanter"]
+    ignore-diacritics: true
+
+  - category: "SoraMC"
+    question: "Tên gọi quen thuộc khác của máy chủ SoraMC là gì?"
+    answers: ["Sora Chill", "SoraChill"]
+    ignore-diacritics: true
+
+  - category: "SoraMC"
+    question: "Trên SoraMC, lệnh nào dùng để mở giao diện bán nhanh vật phẩm? (chat tên lệnh, không gõ dấu /)"
+    answers: ["sellgui"]
+    ignore-diacritics: true
+
+  - category: "SoraMC"
+    question: "Trên SoraMC, lệnh nào giúp bật bay miễn phí trong vùng đất đã claim? (chat tên lệnh, không gõ dấu /)"
+    answers: ["cfly", "claimfly"]
+    ignore-diacritics: true
+
+  - category: "SoraMC"
+    question: "Trên SoraMC, lệnh nào dùng để quay về khu vực trung tâm (Spawn)? (chat tên lệnh, không gõ dấu /)"
+    answers: ["spawn"]
+    ignore-diacritics: true
+
+  # --- MINECRAFT (10 câu) ---
+  - category: "Minecraft"
+    question: "1 stack vật phẩm thông thường trong Minecraft có bao nhiêu cái?"
+    answers: ["64"]
+    ignore-diacritics: true
+
+  - category: "Minecraft"
+    question: "Quái vật màu xanh nào nổi tiếng với khả năng phát nổ khi lại gần?"
+    answers: ["Creeper"]
+    ignore-diacritics: true
+
+  - category: "Minecraft"
+    question: "Vật liệu bền hơn cả Kim Cương trong Minecraft là gì?"
+    answers: ["Netherite"]
+    ignore-diacritics: true
+
+  - category: "Minecraft"
+    question: "Cần tối thiểu bao nhiêu khối Hắc Diện Thạch (Obsidian) để xây khung cổng Nether?"
+    answers: ["10"]
+    ignore-diacritics: true
+
+  - category: "Minecraft"
+    question: "Loài quái vật cao đen trong Minecraft sẽ tấn công nếu bạn nhìn thẳng vào mắt nó?"
+    answers: ["Enderman"]
+    ignore-diacritics: true
+
+  - category: "Minecraft"
+    question: "Vật phẩm nào giúp người chơi hồi sinh ngay lập tức khi sắp chết (cầm trên tay)?"
+    answers: ["Totem", "Totem of Undying", "Vật tổ bất tử", "Vat to bat tu"]
+    ignore-diacritics: true
+
+  - category: "Minecraft"
+    question: "Đôi cánh giúp người chơi lượn trên không trung trong Minecraft tên là gì?"
+    answers: ["Elytra"]
+    ignore-diacritics: true
+
+  - category: "Minecraft"
+    question: "Quái vật mù cực mạnh sống ở quần xã Deep Dark tên là gì?"
+    answers: ["Warden"]
+    ignore-diacritics: true
+
+  - category: "Minecraft"
+    question: "Để tạo ra 1 khối Bàn Chế Tạo (Crafting Table), ta cần bao nhiêu tấm gỗ (Planks)?"
+    answers: ["4"]
+    ignore-diacritics: true
+
+  - category: "Minecraft"
+    question: "Loại đá quý nào dùng làm tiền tệ trao đổi chính với Dân Làng (Villager)?"
+    answers: ["Emerald", "Ngọc lục bảo", "Ngoc luc bao"]
+    ignore-diacritics: true
+
+  # --- TOÁN HỌC (14 câu) ---
+  - category: "Toán học"
+    question: "Giá trị của sin(90°) bằng bao nhiêu?"
+    answers: ["1"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Giá trị của tan(45°) bằng bao nhiêu?"
+    answers: ["1"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Giá trị của 0! (0 giai thừa) bằng bao nhiêu?"
+    answers: ["1"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "2 lũy thừa 10 (2^10) bằng bao nhiêu?"
+    answers: ["1024"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Tổng các góc trong một tam giác bằng bao nhiêu độ?"
+    answers: ["180", "180 độ", "180 do"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Tổng các góc trong một tứ giác lồi bằng bao nhiêu độ?"
+    answers: ["360", "360 độ", "360 do"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Số nguyên tố chẵn duy nhất là số nào?"
+    answers: ["2"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Căn bậc hai số học của 144 bằng bao nhiêu?"
+    answers: ["12"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Giá trị của 5! (5 giai thừa) bằng bao nhiêu?"
+    answers: ["120"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Giá trị của sin(30°) bằng bao nhiêu?"
+    answers: ["0.5", "0,5", "1/2"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Giá trị của log cơ số 10 của 1000 (log10(1000)) bằng bao nhiêu?"
+    answers: ["3"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Đạo hàm của hàm số y = x^2 tại x = 3 bằng bao nhiêu?"
+    answers: ["6"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Số Pi (π) làm tròn đến 2 chữ số thập phân bằng bao nhiêu?"
+    answers: ["3.14", "3,14"]
+    ignore-diacritics: true
+
+  - category: "Toán học"
+    question: "Trong tam giác vuông có hai cạnh góc vuông là 3 và 4 thì cạnh huyền bằng bao nhiêu?"
+    answers: ["5"]
+    ignore-diacritics: true
+
+  # --- VẬT LÝ (12 câu) ---
+  - category: "Vật lý"
+    question: "Đơn vị đo lực trong hệ SI có tên gọi là gì?"
+    answers: ["Newton", "Niuton", "N"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Đơn vị đo tần số trong hệ SI là gì?"
+    answers: ["Hertz", "Hec", "Hz"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Đơn vị đo cường độ dòng điện là gì?"
+    answers: ["Ampe", "Ampere", "A"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Ánh sáng truyền trong chân không với vận tốc xấp xỉ bao nhiêu nghìn km/s?"
+    answers: ["300", "300000"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Nước tinh khiết sôi ở bao nhiêu độ C (ở áp suất 1 atm)?"
+    answers: ["100", "100C", "100 độ", "100 do"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Đơn vị đo hiệu điện thế trong hệ SI là gì?"
+    answers: ["Vôn", "Von", "Volt", "V"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Đơn vị đo điện trở trong hệ SI là gì?"
+    answers: ["Ôm", "Om", "Ohm"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Đơn vị đo công và năng lượng trong hệ SI là gì?"
+    answers: ["Jun", "Joule", "J"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Đơn vị đo công suất trong hệ SI là gì?"
+    answers: ["Oát", "Oat", "Watt", "W"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Đơn vị đo áp suất trong hệ SI là gì?"
+    answers: ["Pascal", "Patxcan", "Pa"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Nước tinh khiết đông đặc ở bao nhiêu độ C (ở áp suất 1 atm)?"
+    answers: ["0", "0C", "0 độ", "0 do"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    question: "Trong định luật Ôm I = U/R, chữ R là ký hiệu của đại lượng nào?"
+    answers: ["Điện trở", "Dien tro"]
+    ignore-diacritics: true
+
+  # --- HÓA HỌC (14 câu) ---
+  - category: "Hóa học"
+    question: "Ký hiệu hóa học của nguyên tố Vàng là gì?"
+    answers: ["Au"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Ký hiệu hóa học của nguyên tố Sắt là gì?"
+    answers: ["Fe"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Nguyên tử khối của Sắt (Fe) bằng bao nhiêu?"
+    answers: ["56"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Phân tử khối của axit sunfuric (H2SO4) bằng bao nhiêu?"
+    answers: ["98"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Phân tử khối của đá vôi (CaCO3) bằng bao nhiêu?"
+    answers: ["100"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Độ pH của dung dịch trung tính (nước tinh khiết) ở 25°C bằng bao nhiêu?"
+    answers: ["7"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Công thức hóa học của muối ăn là gì?"
+    answers: ["NaCl"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Nguyên tố hóa học nào nhẹ nhất trong bảng tuần hoàn?"
+    answers: ["Hydro", "Hidro", "Hydrogen", "H"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Kim loại nào dẫn điện tốt nhất trong tất cả các kim loại?"
+    answers: ["Bạc", "Bac", "Silver", "Ag"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Kim loại nào tồn tại ở thể lỏng ở nhiệt độ phòng?"
+    answers: ["Thủy ngân", "Thuy ngan", "Mercury", "Hg"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Khí nào chiếm tỉ lệ thể tích lớn nhất trong không khí (khoảng 78%)?"
+    answers: ["Nitơ", "Nito", "Nitrogen", "N2"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Công thức hóa học của khí metan (methane) là gì?"
+    answers: ["CH4"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Phân tử khối của natri hiđroxit (NaOH) bằng bao nhiêu?"
+    answers: ["40"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    question: "Ký hiệu hóa học của nguyên tố Đồng là gì?"
+    answers: ["Cu"]
+    ignore-diacritics: true
+
+  # --- SINH HỌC (10 câu) ---
+  - category: "Sinh học"
+    question: "Bộ nhiễm sắc thể lưỡng bội (2n) của người bình thường có bao nhiêu nhiễm sắc thể?"
+    answers: ["46"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    question: "Bào quan nào được ví là 'nhà máy năng lượng' (tạo ATP) của tế bào?"
+    answers: ["Ti thể", "Ti the", "Mitochondria"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    question: "Quá trình cây xanh dùng năng lượng ánh sáng mặt trời để tổng hợp chất hữu cơ gọi là gì?"
+    answers: ["Quang hợp", "Quang hop"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    question: "Trong hệ nhóm máu ABO, nhóm máu nào có thể truyền cho tất cả các nhóm máu khác?"
+    answers: ["O", "nhóm O", "nhom O"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    question: "Trong hệ nhóm máu ABO, nhóm máu nào có thể nhận được tất cả các nhóm máu khác?"
+    answers: ["AB", "nhóm AB", "nhom AB"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    question: "Loại vitamin nào được da tổng hợp khi tiếp xúc với ánh sáng mặt trời buổi sáng?"
+    answers: ["Vitamin D", "D"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    question: "Loại tế bào máu nào có chức năng chính là vận chuyển khí oxy (O2)?"
+    answers: ["Hồng cầu", "Hong cau"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    question: "Loại tế bào máu nào có nhiệm vụ bảo vệ cơ thể, tiêu diệt vi khuẩn xâm nhập?"
+    answers: ["Bạch cầu", "Bach cau"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    question: "Phân tử mang thông tin di truyền trong nhân tế bào sinh vật được viết tắt 3 chữ là gì?"
+    answers: ["ADN", "DNA"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    question: "Nhà khoa học nào được mệnh danh là cha đẻ của ngành Di truyền học (thí nghiệm đậu Hà Lan)?"
+    answers: ["Mendel", "Menđen", "Menden"]
+    ignore-diacritics: true
+
+  # --- NGỮ VĂN (12 câu) ---
+  - category: "Ngữ văn"
+    question: "Ai là tác giả của kiệt tác 'Truyện Kiều'?"
+    answers: ["Nguyễn Du", "Nguyen Du"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Tác phẩm 'Truyện Kiều' của Nguyễn Du gồm tổng cộng bao nhiêu câu thơ lục bát?"
+    answers: ["3254"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Ai là tác giả của hai truyện ngắn nổi tiếng 'Lão Hạc' và 'Chí Phèo'?"
+    answers: ["Nam Cao"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Ai là tác giả của tiểu thuyết hiện thực 'Tắt đèn' (nhân vật chị Dậu)?"
+    answers: ["Ngô Tất Tố", "Ngo Tat To"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Ai là tác giả của bài thơ 'Tây Tiến'?"
+    answers: ["Quang Dũng", "Quang Dung"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Nữ nhà thơ nào là tác giả của bài thơ tình nổi tiếng 'Sóng'?"
+    answers: ["Xuân Quỳnh", "Xuan Quynh"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Ai là tác giả của bài thơ 'Việt Bắc' và bài thơ 'Lượm'?"
+    answers: ["Tố Hữu", "To Huu"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Ai là tác giả của bài thơ 'Đồng chí'?"
+    answers: ["Chính Hữu", "Chinh Huu"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Ai là tác giả của 'Bài thơ về tiểu đội xe không kính'?"
+    answers: ["Phạm Tiến Duật", "Pham Tien Duat"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Ai là tác giả của bài thơ 'Bếp lửa'?"
+    answers: ["Bằng Việt", "Bang Viet"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Ai là tác giả của áng thiên cổ hùng văn 'Bình Ngô đại cáo'?"
+    answers: ["Nguyễn Trãi", "Nguyen Trai"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    question: "Ai là tác giả của tác phẩm 'Hịch tướng sĩ'?"
+    answers: ["Trần Quốc Tuấn", "Tran Quoc Tuan", "Trần Hưng Đạo", "Tran Hung Dao"]
+    ignore-diacritics: true
+
+  # --- LỊCH SỬ (10 câu) ---
+  - category: "Lịch sử"
+    question: "Cách mạng tháng Tám thành công và Bác Hồ đọc Tuyên ngôn Độc lập vào năm nào?"
+    answers: ["1945"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    question: "Chiến thắng lịch sử Điện Biên Phủ 'lừng lẫy năm châu, chấn động địa cầu' diễn ra năm nào?"
+    answers: ["1954"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    question: "Miền Nam hoàn toàn giải phóng, thống nhất đất nước vào năm nào?"
+    answers: ["1975"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    question: "Ai lãnh đạo quân dân ta đánh tan quân Nam Hán trên sông Bạch Đằng năm 938?"
+    answers: ["Ngô Quyền", "Ngo Quyen"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    question: "Vua Lý Công Uẩn ban Chiếu dời đô từ Hoa Lư về Thăng Long vào năm nào?"
+    answers: ["1010"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    question: "Vị anh hùng áo vải nào lãnh đạo nghĩa quân Tây Sơn đại phá quân Thanh năm 1789?"
+    answers: ["Quang Trung", "Nguyễn Huệ", "Nguyen Hue"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    question: "Hai Bà Trưng phất cờ khởi nghĩa chống quân Đông Hán vào năm nào?"
+    answers: ["40", "năm 40", "nam 40"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    question: "Ai là người lãnh đạo cuộc khởi nghĩa Lam Sơn (1418–1427) đánh đuổi quân Minh?"
+    answers: ["Lê Lợi", "Le Loi", "Lê Thái Tổ", "Le Thai To"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    question: "Chiến tranh thế giới thứ hai (World War II) kết thúc vào năm nào?"
+    answers: ["1945"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    question: "Vị vua nào lập ra nhà Tiền Lê và lãnh đạo kháng chiến chống Tống năm 981?"
+    answers: ["Lê Hoàn", "Le Hoan", "Lê Đại Hành", "Le Dai Hanh"]
+    ignore-diacritics: true
+
+  # --- ĐỊA LÝ (10 câu) ---
+  - category: "Địa lý"
+    question: "Thủ đô của Việt Nam là thành phố nào?"
+    answers: ["Hà Nội", "Ha Noi", "Hanoi"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    question: "Đỉnh núi cao nhất Việt Nam (nóc nhà Đông Dương) tên là gì?"
+    answers: ["Fansipan", "Phan Xi Păng", "Phanxipang"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    question: "Đại dương có diện tích lớn nhất trên Trái Đất là đại dương nào?"
+    answers: ["Thái Bình Dương", "Thai Binh Duong", "Pacific"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    question: "Châu lục có diện tích lớn nhất thế giới là châu lục nào?"
+    answers: ["Châu Á", "Chau A", "Asia"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    question: "Đỉnh núi cao nhất thế giới thuộc dãy Himalaya tên là gì?"
+    answers: ["Everest", "Chomolungma"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    question: "Sa mạc nóng lớn nhất thế giới nằm ở châu Phi tên là gì?"
+    answers: ["Sahara"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    question: "Đường vĩ tuyến 0 độ chia Trái Đất thành hai bán cầu Bắc và Nam gọi là gì?"
+    answers: ["Xích đạo", "Xich dao", "Equator"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    question: "Hành tinh nào nằm gần Mặt Trời nhất trong Hệ Mặt Trời?"
+    answers: ["Sao Thủy", "Sao Thuy", "Mercury"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    question: "Vịnh biển nổi tiếng của Việt Nam nhiều lần được UNESCO công nhận là Di sản Thiên nhiên Thế giới?"
+    answers: ["Hạ Long", "Ha Long", "Vịnh Hạ Long", "Vinh Ha Long"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    question: "Con sông nào dài nhất châu Phi (thường được nhắc đến là sông dài nhất thế giới)?"
+    answers: ["Sông Nin", "Song Nin", "Nin", "Nile"]
+    ignore-diacritics: true
+
+  # --- TIẾNG ANH (12 câu) ---
+  - category: "Tiếng Anh"
+    question: "Dạng quá khứ đơn (V2) của động từ 'go' trong tiếng Anh là gì?"
+    answers: ["went"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Dạng quá khứ đơn (V2) của động từ 'buy' trong tiếng Anh là gì?"
+    answers: ["bought"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Dạng quá khứ đơn (V2) của động từ 'teach' trong tiếng Anh là gì?"
+    answers: ["taught"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Dạng quá khứ phân từ (V3) của động từ 'write' trong tiếng Anh là gì?"
+    answers: ["written"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Dạng quá khứ phân từ (V3) của động từ 'speak' trong tiếng Anh là gì?"
+    answers: ["spoken"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Dạng quá khứ đơn (V2) của động từ 'swim' trong tiếng Anh là gì?"
+    answers: ["swam"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Từ 'thư viện' trong tiếng Anh viết là gì?"
+    answers: ["library"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Từ 'môi trường' trong tiếng Anh viết là gì?"
+    answers: ["environment"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Từ 'kiến thức' trong tiếng Anh viết là gì?"
+    answers: ["knowledge"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Từ trái nghĩa (antonym) với 'ancient' (cổ đại) trong tiếng Anh là gì?"
+    answers: ["modern"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Dạng số nhiều (plural) của danh từ 'child' trong tiếng Anh là gì?"
+    answers: ["children"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    question: "Dạng số nhiều (plural) của danh từ 'tooth' trong tiếng Anh là gì?"
+    answers: ["teeth"]
+    ignore-diacritics: true
+
+  # --- TIN HỌC (10 câu) ---
+  - category: "Tin học"
+    question: "1 Byte bằng bao nhiêu bit?"
+    answers: ["8"]
+    ignore-diacritics: true
+
+  - category: "Tin học"
+    question: "1 KB (Kilobyte theo hệ nhị phân trong Tin học) bằng bao nhiêu Byte?"
+    answers: ["1024"]
+    ignore-diacritics: true
+
+  - category: "Tin học"
+    question: "Bộ phận được ví như 'bộ não' xử lý trung tâm của máy tính viết tắt 3 chữ là gì?"
+    answers: ["CPU"]
+    ignore-diacritics: true
+
+  - category: "Tin học"
+    question: "Bộ nhớ truy cập ngẫu nhiên (mất dữ liệu khi tắt máy) viết tắt 3 chữ là gì?"
+    answers: ["RAM"]
+    ignore-diacritics: true
+
+  - category: "Tin học"
+    question: "Tổ hợp phím tắt dùng để sao chép (Copy) trên Windows là gì?"
+    answers: ["Ctrl+C", "Ctrl C"]
+    ignore-diacritics: true
+
+  - category: "Tin học"
+    question: "Tổ hợp phím tắt dùng để hoàn tác (Undo) trên Windows là gì?"
+    answers: ["Ctrl+Z", "Ctrl Z"]
+    ignore-diacritics: true
+
+  - category: "Tin học"
+    question: "Ngôn ngữ đánh dấu chuẩn dùng để xây dựng cấu trúc trang web viết tắt 4 chữ là gì?"
+    answers: ["HTML"]
+    ignore-diacritics: true
+
+  - category: "Tin học"
+    question: "Trong ngôn ngữ lập trình Python, từ khóa nào dùng để định nghĩa một hàm?"
+    answers: ["def"]
+    ignore-diacritics: true
+
+  - category: "Tin học"
+    question: "Số nhị phân 1010 đổi sang hệ thập phân bằng bao nhiêu?"
+    answers: ["10"]
+    ignore-diacritics: true
+
+  - category: "Tin học"
+    question: "Hệ đếm cơ số 2 dùng trong máy tính được gọi là hệ gì?"
+    answers: ["Nhị phân", "Nhi phan", "Binary"]
+    ignore-diacritics: true
+
+  # --- GDCD (8 câu) ---
+  - category: "GDCD"
+    question: "Theo Hiến pháp Việt Nam, công dân từ đủ bao nhiêu tuổi có quyền bầu cử?"
+    answers: ["18", "18 tuổi", "18 tuoi"]
+    ignore-diacritics: true
+
+  - category: "GDCD"
+    question: "Theo Hiến pháp Việt Nam, công dân từ đủ bao nhiêu tuổi có quyền ứng cử vào Quốc hội?"
+    answers: ["21", "21 tuổi", "21 tuoi"]
+    ignore-diacritics: true
+
+  - category: "GDCD"
+    question: "Theo Luật Hôn nhân và Gia đình Việt Nam, nam từ đủ bao nhiêu tuổi được phép kết hôn?"
+    answers: ["20", "20 tuổi", "20 tuoi"]
+    ignore-diacritics: true
+
+  - category: "GDCD"
+    question: "Cơ quan quyền lực nhà nước cao nhất của nước CHXHCN Việt Nam là cơ quan nào?"
+    answers: ["Quốc hội", "Quoc hoi"]
+    ignore-diacritics: true
+
+  - category: "GDCD"
+    question: "Hiến pháp hiện hành của nước CHXHCN Việt Nam được ban hành vào năm nào?"
+    answers: ["2013"]
+    ignore-diacritics: true
+
+  - category: "GDCD"
+    question: "Số điện thoại khẩn cấp gọi Cảnh sát tại Việt Nam là số nào?"
+    answers: ["113"]
+    ignore-diacritics: true
+
+  - category: "GDCD"
+    question: "Số điện thoại khẩn cấp gọi Cứu hỏa (PCCC) tại Việt Nam là số nào?"
+    answers: ["114"]
+    ignore-diacritics: true
+
+  - category: "GDCD"
+    question: "Số điện thoại khẩn cấp gọi Cấp cứu y tế tại Việt Nam là số nào?"
+    answers: ["115"]
+    ignore-diacritics: true

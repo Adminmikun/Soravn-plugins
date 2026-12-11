@@ -1,0 +1,62 @@
+name: SoraChatGames
+version: '${project.version}'
+main: vn.soramc.chatgames.SoraChatGamesPlugin
+api-version: '1.21'
+authors:
+  - SoraMC
+description: Minigame chat tiếng Việt đa môn học, công bằng Java/Bedrock dành cho SoraMC.
+softdepend:
+  - Vault
+  - Essentials
+  - PlaceholderAPI
+libraries:
+  - org.xerial:sqlite-jdbc:3.47.1.0
+
+commands:
+  sorachatgames:
+    description: Lệnh chính của SoraChatGames
+    aliases:
+      - cg
+      - chatgames
+    usage: /cg [help|toggle|top|claim|stats|start|stop|reload|ai]
+
+permissions:
+  sorachatgames.play:
+    description: Cho phép tham gia trả lời minigame chat
+    default: true
+  sorachatgames.toggle:
+    description: Cho phép tự tắt/bật thông báo minigame cá nhân
+    default: true
+  sorachatgames.top:
+    description: Cho phép xem bảng xếp hạng
+    default: true
+  sorachatgames.claim:
+    description: Cho phép nhận vật phẩm/thưởng đang chờ
+    default: true
+  sorachatgames.stats:
+    description: Cho phép xem thống kê cá nhân
+    default: true
+  sorachatgames.alert:
+    description: Nhận cảnh báo nghi vấn bot phản xạ quá nhanh
+    default: op
+  sorachatgames.admin:
+    description: Toàn quyền quản trị SoraChatGames (start, stop, reload, ai)
+    default: op
+    children:
+      sorachatgames.start: true
+      sorachatgames.stop: true
+      sorachatgames.reload: true
+      sorachatgames.ai: true
+      sorachatgames.alert: true
+  sorachatgames.start:
+    description: Khởi chạy thủ công một ván minigame
+    default: op
+  sorachatgames.stop:
+    description: Dừng ván minigame đang diễn ra
+    default: op
+  sorachatgames.reload:
+    description: Tải lại toàn bộ cấu hình SoraChatGames
+    default: op
+  sorachatgames.ai:
+    description: Sử dụng lệnh sinh câu hỏi bằng AI theo lô
+    default: op

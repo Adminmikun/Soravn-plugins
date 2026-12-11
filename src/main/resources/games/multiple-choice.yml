@@ -1,0 +1,1517 @@
+# ============================================================
+# Multiple Choice (Trắc nghiệm A / B / C / D)
+# Ngân hàng 150 câu hỏi THCS & THPT Việt Nam + SoraMC & Minecraft
+# ============================================================
+
+questions:
+  # --- SORAMC (7 câu) ---
+  sora_1:
+    category: "SoraMC"
+    question: "Lệnh nào giúp bạn bay miễn phí trong vùng đất đã claim trên SoraMC?"
+    options:
+      - "A. /fly"
+      - "B. /cfly"
+      - "C. /rtp"
+      - "D. /home"
+    correct: "B"
+
+  sora_2:
+    category: "SoraMC"
+    question: "Trong /shop của SoraMC, loại vật phẩm nào bị khóa mua (chỉ cho tự đi đào)?"
+    options:
+      - "A. Gỗ và đá"
+      - "B. Đồ ăn"
+      - "C. Khoáng sản"
+      - "D. Đèn biển"
+    correct: "C"
+
+  sora_3:
+    category: "SoraMC"
+    question: "Lệnh mở giao diện bán vật phẩm nhanh trên SoraMC là gì?"
+    options:
+      - "A. /sellall"
+      - "B. /sellgui"
+      - "C. /sellhand"
+      - "D. /banhang"
+    correct: "B"
+
+  sora_4:
+    category: "SoraMC"
+    question: "Tỉ lệ thành công và tỉ lệ vỡ đồ của phù phép tùy biến /enchanter trên SoraMC là?"
+    options:
+      - "A. 100% thành công, 0% vỡ đồ"
+      - "B. 80% thành công, 20% vỡ đồ"
+      - "C. 50% thành công, 10% vỡ đồ"
+      - "D. 90% thành công, 5% vỡ đồ"
+    correct: "A"
+
+  sora_5:
+    category: "SoraMC"
+    question: "Lệnh /rtp trên SoraMC hoạt động ở thế giới nào?"
+    options:
+      - "A. Chỉ Nether"
+      - "B. Chỉ The End"
+      - "C. Chỉ Overworld"
+      - "D. Cả 3 thế giới"
+    correct: "C"
+
+  sora_6:
+    category: "SoraMC"
+    question: "4 bậc phù phép tùy biến ở /enchanter trên SoraMC gồm Simple, Unique, Elite và gì?"
+    options:
+      - "A. Mythic"
+      - "B. Legendary"
+      - "C. Ultimate"
+      - "D. Master"
+    correct: "B"
+
+  sora_7:
+    category: "SoraMC"
+    question: "Trên SoraMC, lệnh nào dùng để chia sẻ thời gian bay cho bạn bè?"
+    options:
+      - "A. /fly share"
+      - "B. /fly give"
+      - "C. /fly send"
+      - "D. /fly gift"
+    correct: "A"
+
+  # --- MINECRAFT (7 câu) ---
+  mc_1:
+    category: "Minecraft"
+    question: "1 block di chuyển ở Nether tương ứng bao nhiêu block ở Overworld?"
+    options:
+      - "A. 4 block"
+      - "B. 8 block"
+      - "C. 16 block"
+      - "D. 32 block"
+    correct: "B"
+
+  mc_2:
+    category: "Minecraft"
+    question: "Cần tối thiểu bao nhiêu khối Obsidian để dựng khung cổng Nether hoạt động?"
+    options:
+      - "A. 8 khối"
+      - "B. 10 khối"
+      - "C. 12 khối"
+      - "D. 14 khối"
+    correct: "B"
+
+  mc_3:
+    category: "Minecraft"
+    question: "Vật phẩm nào giúp hồi sinh ngay khi nhận sát thương chí mạng?"
+    options:
+      - "A. Táo Vàng"
+      - "B. Totem of Undying"
+      - "C. Ngọc Ender"
+      - "D. Ngôi Sao Nether"
+    correct: "B"
+
+  mc_4:
+    category: "Minecraft"
+    question: "Quái vật nào trong Minecraft sợ mèo và bỏ chạy khi lại gần?"
+    options:
+      - "A. Creeper"
+      - "B. Skeleton"
+      - "C. Zombie"
+      - "D. Enderman"
+    correct: "A"
+
+  mc_5:
+    category: "Minecraft"
+    question: "Loại cuốc tối thiểu cần dùng để khai thác được khối Obsidian là gì?"
+    options:
+      - "A. Cuốc Đá"
+      - "B. Cuốc Sắt"
+      - "C. Cuốc Kim Cương"
+      - "D. Cuốc Vàng"
+    correct: "C"
+
+  mc_6:
+    category: "Minecraft"
+    question: "Phù phép nào giúp thu thập nguyên khối quặng thay vì vật phẩm rơi ra?"
+    options:
+      - "A. Silk Touch"
+      - "B. Fortune"
+      - "C. Efficiency"
+      - "D. Unbreaking"
+    correct: "A"
+
+  mc_7:
+    category: "Minecraft"
+    question: "Để triệu hồi Wither cần 4 khối Soul Sand (hoặc Soul Soil) và mấy đầu Wither Skeleton?"
+    options:
+      - "A. 1 đầu"
+      - "B. 2 đầu"
+      - "C. 4 đầu"
+      - "D. 3 đầu"
+    correct: "D"
+
+  # --- TOÁN HỌC (16 câu) ---
+  toan_1:
+    category: "Toán học"
+    question: "Đạo hàm của hàm số y = x³ là gì?"
+    options:
+      - "A. x²"
+      - "B. 2x²"
+      - "C. 3x²"
+      - "D. 3x"
+    correct: "C"
+
+  toan_2:
+    category: "Toán học"
+    question: "Nguyên hàm của hàm số f(x) = cos(x) là gì?"
+    options:
+      - "A. sin(x) + C"
+      - "B. -sin(x) + C"
+      - "C. cos(x) + C"
+      - "D. tan(x) + C"
+    correct: "A"
+
+  toan_3:
+    category: "Toán học"
+    question: "Giá trị của log₂(64) bằng bao nhiêu?"
+    options:
+      - "A. 5"
+      - "B. 6"
+      - "C. 7"
+      - "D. 8"
+    correct: "B"
+
+  toan_4:
+    category: "Toán học"
+    question: "Số cách chọn 2 bạn từ một nhóm 5 bạn (C(5,2)) là bao nhiêu?"
+    options:
+      - "A. 8"
+      - "B. 10"
+      - "C. 15"
+      - "D. 20"
+    correct: "B"
+
+  toan_5:
+    category: "Toán học"
+    question: "Thể tích khối chóp có diện tích đáy B và chiều cao h là?"
+    options:
+      - "A. V = B·h"
+      - "B. V = 1/2·B·h"
+      - "C. V = 1/3·B·h"
+      - "D. V = 4/3·B·h"
+    correct: "C"
+
+  toan_6:
+    category: "Toán học"
+    question: "Tổng hai nghiệm của phương trình x² - 7x + 12 = 0 là?"
+    options:
+      - "A. -7"
+      - "B. 7"
+      - "C. 12"
+      - "D. 5"
+    correct: "B"
+
+  toan_7:
+    category: "Toán học"
+    question: "Tam giác vuông có hai cạnh góc vuông là 6cm và 8cm thì cạnh huyền dài bao nhiêu?"
+    options:
+      - "A. 9 cm"
+      - "B. 12 cm"
+      - "C. 14 cm"
+      - "D. 10 cm"
+    correct: "D"
+
+  toan_8:
+    category: "Toán học"
+    question: "Khai triển hằng đẳng thức (a - b)² bằng biểu thức nào sau đây?"
+    options:
+      - "A. a² - 2ab + b²"
+      - "B. a² + 2ab + b²"
+      - "C. a² - b²"
+      - "D. a² - ab + b²"
+    correct: "A"
+
+  toan_9:
+    category: "Toán học"
+    question: "Tổng ba góc trong một tam giác phẳng luôn bằng bao nhiêu độ?"
+    options:
+      - "A. 90°"
+      - "B. 360°"
+      - "C. 180°"
+      - "D. 270°"
+    correct: "C"
+
+  toan_10:
+    category: "Toán học"
+    question: "Giá trị của biểu thức sin²(x) + cos²(x) với mọi số thực x luôn bằng?"
+    options:
+      - "A. 0"
+      - "B. 1"
+      - "C. 2"
+      - "D. -1"
+    correct: "B"
+
+  toan_11:
+    category: "Toán học"
+    question: "Gieo một con xúc xắc cân đối 6 mặt một lần, xác suất ra mặt chẵn là?"
+    options:
+      - "A. 1/2"
+      - "B. 1/3"
+      - "C. 1/6"
+      - "D. 2/3"
+    correct: "A"
+
+  toan_12:
+    category: "Toán học"
+    question: "Trong tập hợp số phức, giá trị của đơn vị ảo i² bằng bao nhiêu?"
+    options:
+      - "A. 1"
+      - "B. 0"
+      - "C. i"
+      - "D. -1"
+    correct: "D"
+
+  toan_13:
+    category: "Toán học"
+    question: "Căn bậc hai số học của 81 là số nào sau đây?"
+    options:
+      - "A. -9"
+      - "B. 8.1"
+      - "C. 9"
+      - "D. 27"
+    correct: "C"
+
+  toan_14:
+    category: "Toán học"
+    question: "Số đo góc nội tiếp chắn nửa đường tròn luôn bằng bao nhiêu độ?"
+    options:
+      - "A. 60°"
+      - "B. 90°"
+      - "C. 120°"
+      - "D. 180°"
+    correct: "B"
+
+  toan_15:
+    category: "Toán học"
+    question: "Trong mặt phẳng Oxy, khoảng cách từ điểm M(3; 4) đến gốc tọa độ O(0; 0) là?"
+    options:
+      - "A. 3"
+      - "B. 4"
+      - "C. 7"
+      - "D. 5"
+    correct: "D"
+
+  toan_16:
+    category: "Toán học"
+    question: "Số hoán vị của 4 phần tử khác nhau (P₄ = 4!) bằng bao nhiêu?"
+    options:
+      - "A. 24"
+      - "B. 16"
+      - "C. 12"
+      - "D. 8"
+    correct: "A"
+
+  # --- VẬT LÝ (15 câu) ---
+  ly_1:
+    category: "Vật lý"
+    question: "Đơn vị đo công suất điện trong hệ SI là gì?"
+    options:
+      - "A. Jun (J)"
+      - "B. Oát (W)"
+      - "C. Vôn (V)"
+      - "D. Ôm (Ω)"
+    correct: "B"
+
+  ly_2:
+    category: "Vật lý"
+    question: "Công thức định luật Ôm cho đoạn mạch chỉ có điện trở R là?"
+    options:
+      - "A. I = U / R"
+      - "B. I = U · R"
+      - "C. R = I / U"
+      - "D. U = I / R"
+    correct: "A"
+
+  ly_3:
+    category: "Vật lý"
+    question: "Sóng cơ KHÔNG truyền được trong môi trường nào sau đây?"
+    options:
+      - "A. Chất rắn"
+      - "B. Chất lỏng"
+      - "C. Không khí"
+      - "D. Chân không"
+    correct: "D"
+
+  ly_4:
+    category: "Vật lý"
+    question: "Một vật khối lượng 4kg chuyển động với vận tốc 3m/s có động năng bằng?"
+    options:
+      - "A. 12 J"
+      - "B. 18 J"
+      - "C. 24 J"
+      - "D. 36 J"
+    correct: "B"
+
+  ly_5:
+    category: "Vật lý"
+    question: "Chu kỳ dao động điều hòa T liên hệ với tần số f theo công thức nào?"
+    options:
+      - "A. T = 1 / f"
+      - "B. T = 2π·f"
+      - "C. T = f²"
+      - "D. T = f / 2"
+    correct: "A"
+
+  ly_6:
+    category: "Vật lý"
+    question: "Bóng đèn 220V - 110W hoạt động bình thường thì cường độ dòng điện qua đèn là?"
+    options:
+      - "A. 0.5 A"
+      - "B. 1 A"
+      - "C. 2 A"
+      - "D. 4 A"
+    correct: "A"
+
+  ly_7:
+    category: "Vật lý"
+    question: "Theo định luật II Newton, công thức liên hệ giữa lực F, khối lượng m và gia tốc a là?"
+    options:
+      - "A. F = m / a"
+      - "B. F = a / m"
+      - "C. F = m·a"
+      - "D. F = m·a²"
+    correct: "C"
+
+  ly_8:
+    category: "Vật lý"
+    question: "Tốc độ ánh sáng trong chân không xấp xỉ bằng bao nhiêu?"
+    options:
+      - "A. 3×10⁶ m/s"
+      - "B. 3×10⁸ m/s"
+      - "C. 3×10⁵ m/s"
+      - "D. 3×10¹⁰ m/s"
+    correct: "B"
+
+  ly_9:
+    category: "Vật lý"
+    question: "Đơn vị đo tần số dao động trong hệ đo lường quốc tế SI là gì?"
+    options:
+      - "A. Giây (s)"
+      - "B. Mét (m)"
+      - "C. Niutơn (N)"
+      - "D. Héc (Hz)"
+    correct: "D"
+
+  ly_10:
+    category: "Vật lý"
+    question: "Mạng điện xoay chiều sinh hoạt tại Việt Nam có tần số tiêu chuẩn là?"
+    options:
+      - "A. 60 Hz"
+      - "B. 100 Hz"
+      - "C. 50 Hz"
+      - "D. 220 Hz"
+    correct: "C"
+
+  ly_11:
+    category: "Vật lý"
+    question: "Hiện tượng ánh sáng trắng tách thành dải màu cầu vồng qua lăng kính gọi là gì?"
+    options:
+      - "A. Tán sắc ánh sáng"
+      - "B. Phản xạ toàn phần"
+      - "C. Nhiễu xạ ánh sáng"
+      - "D. Giao thoa ánh sáng"
+    correct: "A"
+
+  ly_12:
+    category: "Vật lý"
+    question: "Ở áp suất tiêu chuẩn (1 atm), nước tinh khiết sôi ở nhiệt độ bao nhiêu?"
+    options:
+      - "A. 0°C"
+      - "B. 100°C"
+      - "C. 80°C"
+      - "D. 120°C"
+    correct: "B"
+
+  ly_13:
+    category: "Vật lý"
+    question: "Hạt nhân nguyên tử được cấu tạo từ hai loại hạt cơ bản nào?"
+    options:
+      - "A. Electron và Proton"
+      - "B. Electron và Nơtron"
+      - "C. Photon và Nơtron"
+      - "D. Proton và Nơtron"
+    correct: "D"
+
+  ly_14:
+    category: "Vật lý"
+    question: "Công thức tính áp suất chất lỏng ở độ sâu h với trọng lượng riêng d là?"
+    options:
+      - "A. p = d·h"
+      - "B. p = d / h"
+      - "C. p = h / d"
+      - "D. p = 2·d·h"
+    correct: "A"
+
+  ly_15:
+    category: "Vật lý"
+    question: "Trong các tia phóng xạ sau, tia nào có khả năng đâm xuyên mạnh nhất?"
+    options:
+      - "A. Tia Alpha (α)"
+      - "B. Tia Beta cộng (β+)"
+      - "C. Tia Gamma (γ)"
+      - "D. Tia Beta trừ (β-)"
+    correct: "C"
+
+  # --- HÓA HỌC (15 câu) ---
+  hoa_1:
+    category: "Hóa học"
+    question: "Công thức hóa học của axit sunfuric là gì?"
+    options:
+      - "A. HCl"
+      - "B. HNO3"
+      - "C. H2SO4"
+      - "D. H3PO4"
+    correct: "C"
+
+  hoa_2:
+    category: "Hóa học"
+    question: "Kim loại nào sau đây dẫn điện tốt nhất?"
+    options:
+      - "A. Đồng (Cu)"
+      - "B. Bạc (Ag)"
+      - "C. Vàng (Au)"
+      - "D. Nhôm (Al)"
+    correct: "B"
+
+  hoa_3:
+    category: "Hóa học"
+    question: "Khí nào làm đục nước vôi trong Ca(OH)2?"
+    options:
+      - "A. O2"
+      - "B. N2"
+      - "C. CO2"
+      - "D. H2"
+    correct: "C"
+
+  hoa_4:
+    category: "Hóa học"
+    question: "Dung dịch nào sau đây làm quỳ tím chuyển sang màu xanh?"
+    options:
+      - "A. NaOH"
+      - "B. HCl"
+      - "C. NaCl"
+      - "D. H2SO4"
+    correct: "A"
+
+  hoa_5:
+    category: "Hóa học"
+    question: "Số mol của 11.2g sắt (Fe = 56) là bao nhiêu?"
+    options:
+      - "A. 0.1 mol"
+      - "B. 0.2 mol"
+      - "C. 0.5 mol"
+      - "D. 2 mol"
+    correct: "B"
+
+  hoa_6:
+    category: "Hóa học"
+    question: "Công thức phân tử của glucozơ là gì?"
+    options:
+      - "A. C2H5OH"
+      - "B. C6H12O6"
+      - "C. C12H22O11"
+      - "D. CH3COOH"
+    correct: "B"
+
+  hoa_7:
+    category: "Hóa học"
+    question: "Trong bảng tuần hoàn, nguyên tố có ký hiệu hóa học là K tên là gì?"
+    options:
+      - "A. Canxi"
+      - "B. Kẽm"
+      - "C. Natri"
+      - "D. Kali"
+    correct: "D"
+
+  hoa_8:
+    category: "Hóa học"
+    question: "Khí chiếm tỉ lệ thể tích lớn nhất (khoảng 78%) trong không khí khô là?"
+    options:
+      - "A. Nitơ (N2)"
+      - "B. Oxi (O2)"
+      - "C. Cacbonic (CO2)"
+      - "D. Argon (Ar)"
+    correct: "A"
+
+  hoa_9:
+    category: "Hóa học"
+    question: "Công thức phân tử của metan (ankan đơn giản nhất) là gì?"
+    options:
+      - "A. C2H6"
+      - "B. CH4"
+      - "C. C2H4"
+      - "D. C2H2"
+    correct: "B"
+
+  hoa_10:
+    category: "Hóa học"
+    question: "Khí nào sau đây làm mất màu dung dịch nước brom ở điều kiện thường?"
+    options:
+      - "A. Metan (CH4)"
+      - "B. Etan (C2H6)"
+      - "C. Etilen (C2H4)"
+      - "D. Nitơ (N2)"
+    correct: "C"
+
+  hoa_11:
+    category: "Hóa học"
+    question: "Công thức hóa học của ancol etylic (etanol) là gì?"
+    options:
+      - "A. C2H5OH"
+      - "B. CH3OH"
+      - "C. CH3COOH"
+      - "D. CH3CHO"
+    correct: "A"
+
+  hoa_12:
+    category: "Hóa học"
+    question: "Phản ứng giữa axit cacboxylic và ancol (xúc tác H2SO4 đặc, đun nóng) tạo ra?"
+    options:
+      - "A. Muối và khí H2"
+      - "B. Anken và nước"
+      - "C. Andehit và nước"
+      - "D. Este và nước"
+    correct: "D"
+
+  hoa_13:
+    category: "Hóa học"
+    question: "Kim loại nào sau đây tồn tại ở trạng thái lỏng ở nhiệt độ phòng (25°C)?"
+    options:
+      - "A. Chì (Pb)"
+      - "B. Nhôm (Al)"
+      - "C. Thủy ngân (Hg)"
+      - "D. Thiếc (Sn)"
+    correct: "C"
+
+  hoa_14:
+    category: "Hóa học"
+    question: "Dung dịch có độ pH < 7 ở 25°C mang môi trường gì?"
+    options:
+      - "A. Môi trường axit"
+      - "B. Môi trường bazơ"
+      - "C. Môi trường trung tính"
+      - "D. Không xác định"
+    correct: "A"
+
+  hoa_15:
+    category: "Hóa học"
+    question: "Để nhận biết ion Cl⁻ trong dung dịch, người ta thường dùng thuốc thử nào?"
+    options:
+      - "A. Dung dịch NaOH"
+      - "B. Dung dịch HCl"
+      - "C. Dung dịch BaCl2"
+      - "D. Dung dịch AgNO3"
+    correct: "D"
+
+  # --- SINH HỌC (14 câu) ---
+  sinh_1:
+    category: "Sinh học"
+    question: "Trong phân tử ADN, loại nucleotit nào liên kết bổ sung với Ađênin (A)?"
+    options:
+      - "A. Guanin (G)"
+      - "B. Xitôzin (X/C)"
+      - "C. Timin (T)"
+      - "D. Uraxin (U)"
+    correct: "C"
+
+  sinh_2:
+    category: "Sinh học"
+    question: "Bào quan nào được ví là \"nhà máy năng lượng\" của tế bào nhân thực?"
+    options:
+      - "A. Ribôxôm"
+      - "B. Ti thể"
+      - "C. Bộ máy Gôngi"
+      - "D. Không bào"
+    correct: "B"
+
+  sinh_3:
+    category: "Sinh học"
+    question: "Quá trình quang hợp ở thực vật diễn ra chủ yếu tại bào quan nào?"
+    options:
+      - "A. Lục lạp"
+      - "B. Ti thể"
+      - "C. Nhân tế bào"
+      - "D. Lưới nội chất"
+    correct: "A"
+
+  sinh_4:
+    category: "Sinh học"
+    question: "Trong quá trình quang hợp, cây xanh hấp thụ khí CO2 và thải ra khí nào?"
+    options:
+      - "A. Khí N2"
+      - "B. Khí H2"
+      - "C. Khí CH4"
+      - "D. Khí O2"
+    correct: "D"
+
+  sinh_5:
+    category: "Sinh học"
+    question: "Bộ nhiễm sắc thể lưỡng bội bình thường ở người (2n) gồm bao nhiêu chiếc?"
+    options:
+      - "A. 23 chiếc"
+      - "B. 44 chiếc"
+      - "C. 46 chiếc"
+      - "D. 48 chiếc"
+    correct: "C"
+
+  sinh_6:
+    category: "Sinh học"
+    question: "Nhà bác học nào được mệnh danh là \"cha đẻ của ngành Di truyền học\"?"
+    options:
+      - "A. Gregor Mendel"
+      - "B. Charles Darwin"
+      - "C. Louis Pasteur"
+      - "D. Robert Hooke"
+    correct: "A"
+
+  sinh_7:
+    category: "Sinh học"
+    question: "Loại nucleotit nào CHỈ có ở phân tử ARN mà không có ở phân tử ADN?"
+    options:
+      - "A. Timin (T)"
+      - "B. Uraxin (U)"
+      - "C. Ađênin (A)"
+      - "D. Guanin (G)"
+    correct: "B"
+
+  sinh_8:
+    category: "Sinh học"
+    question: "Trong hệ tuần hoàn người, tế bào máu nào chuyên trách vận chuyển khí O2?"
+    options:
+      - "A. Bạch cầu"
+      - "B. Tiểu cầu"
+      - "C. Huyết tương"
+      - "D. Hồng cầu"
+    correct: "D"
+
+  sinh_9:
+    category: "Sinh học"
+    question: "Nhóm máu nào ở người có thể truyền cho tất cả các nhóm máu khác (hệ ABO)?"
+    options:
+      - "A. Nhóm máu O"
+      - "B. Nhóm máu AB"
+      - "C. Nhóm máu A"
+      - "D. Nhóm máu B"
+    correct: "A"
+
+  sinh_10:
+    category: "Sinh học"
+    question: "Hội chứng Đao (Down) ở người do đột biến thể ba ở cặp NST số mấy?"
+    options:
+      - "A. Cặp NST số 18"
+      - "B. Cặp NST số 13"
+      - "C. Cặp NST số 21"
+      - "D. Cặp NST giới tính"
+    correct: "C"
+
+  sinh_11:
+    category: "Sinh học"
+    question: "Quá trình phân bào tạo ra giao tử có bộ NST giảm đi một nửa gọi là gì?"
+    options:
+      - "A. Nguyên phân"
+      - "B. Giảm phân"
+      - "C. Thụ tinh"
+      - "D. Nhân đôi"
+    correct: "B"
+
+  sinh_12:
+    category: "Sinh học"
+    question: "Trong chuỗi thức ăn, sinh vật sản xuất (bậc dinh dưỡng cấp 1) thường là?"
+    options:
+      - "A. Thực vật tự dưỡng"
+      - "B. Động vật ăn cỏ"
+      - "C. Động vật ăn thịt"
+      - "D. Nấm hoại sinh"
+    correct: "A"
+
+  sinh_13:
+    category: "Sinh học"
+    question: "Cơ quan nào trong cơ thể người có chức năng chính là lọc máu tạo nước tiểu?"
+    options:
+      - "A. Gan"
+      - "B. Phổi"
+      - "C. Dạ dày"
+      - "D. Thận"
+    correct: "D"
+
+  sinh_14:
+    category: "Sinh học"
+    question: "Đơn vị cấu tạo cơ bản (đơn phân) của phân tử protein là gì?"
+    options:
+      - "A. Nucleotit"
+      - "B. Glucozơ"
+      - "C. Axit amin"
+      - "D. Axit béo"
+    correct: "C"
+
+  # --- NGỮ VĂN (16 câu) ---
+  van_1:
+    category: "Ngữ văn"
+    question: "Ai là tác giả của kiệt tác văn học \"Truyện Kiều\"?"
+    options:
+      - "A. Nguyễn Du"
+      - "B. Nguyễn Trãi"
+      - "C. Hồ Xuân Hương"
+      - "D. Nguyễn Đình Chiểu"
+    correct: "A"
+
+  van_2:
+    category: "Ngữ văn"
+    question: "Nhân vật ông Hai với tình yêu làng gắn liền yêu nước xuất hiện trong truyện nào?"
+    options:
+      - "A. Vợ nhặt"
+      - "B. Lão Hạc"
+      - "C. Làng"
+      - "D. Rừng xà nu"
+    correct: "C"
+
+  van_3:
+    category: "Ngữ văn"
+    question: "Tác giả của truyện ngắn \"Chiếc lược ngà\" là nhà văn nào?"
+    options:
+      - "A. Lê Minh Khuê"
+      - "B. Nguyễn Quang Sáng"
+      - "C. Nguyễn Minh Châu"
+      - "D. Anh Đức"
+    correct: "B"
+
+  van_4:
+    category: "Ngữ văn"
+    question: "Truyện ngắn \"Lặng lẽ Sa Pa\" do nhà văn nào sáng tác?"
+    options:
+      - "A. Thạch Lam"
+      - "B. Tô Hoài"
+      - "C. Kim Lân"
+      - "D. Nguyễn Thành Long"
+    correct: "D"
+
+  van_5:
+    category: "Ngữ văn"
+    question: "Nhân vật chị Dậu là nhân vật chính trong tác phẩm nào của Ngô Tất Tố?"
+    options:
+      - "A. Tắt đèn"
+      - "B. Bước đường cùng"
+      - "C. Đời thừa"
+      - "D. Số đỏ"
+    correct: "A"
+
+  van_6:
+    category: "Ngữ văn"
+    question: "Ai là tác giả của truyện ngắn hiện thực nổi tiếng \"Chí Phèo\"?"
+    options:
+      - "A. Ngô Tất Tố"
+      - "B. Nam Cao"
+      - "C. Vũ Trọng Phụng"
+      - "D. Nguyễn Công Hoan"
+    correct: "B"
+
+  van_7:
+    category: "Ngữ văn"
+    question: "Truyện ngắn \"Vợ nhặt\" lấy bối cảnh nạn đói năm 1945 của nhà văn nào?"
+    options:
+      - "A. Nam Cao"
+      - "B. Tô Hoài"
+      - "C. Kim Lân"
+      - "D. Nguyễn Huy Tưởng"
+    correct: "C"
+
+  van_8:
+    category: "Ngữ văn"
+    question: "Tác phẩm \"Vợ chồng A Phủ\" (nhân vật Mị và A Phủ) do ai sáng tác?"
+    options:
+      - "A. Nguyễn Trung Thành"
+      - "B. Nguyễn Tuân"
+      - "C. Chu Văn"
+      - "D. Tô Hoài"
+    correct: "D"
+
+  van_9:
+    category: "Ngữ văn"
+    question: "Bài thơ \"Tây Tiến\" với câu \"Sông Mã xa rồi Tây Tiến ơi\" do ai sáng tác?"
+    options:
+      - "A. Quang Dũng"
+      - "B. Chính Hữu"
+      - "C. Phạm Tiến Duật"
+      - "D. Hoàng Cầm"
+    correct: "A"
+
+  van_10:
+    category: "Ngữ văn"
+    question: "Ai là tác giả của bài thơ \"Việt Bắc\" (\"Mình về mình có nhớ ta\")?"
+    options:
+      - "A. Chế Lan Viên"
+      - "B. Tố Hữu"
+      - "C. Huy Cận"
+      - "D. Xuân Diệu"
+    correct: "B"
+
+  van_11:
+    category: "Ngữ văn"
+    question: "Đoạn trích \"Đất Nước\" trong trường ca \"Mặt đường khát vọng\" của nhà thơ nào?"
+    options:
+      - "A. Nguyễn Đình Thi"
+      - "B. Thanh Hải"
+      - "C. Nguyễn Khoa Điềm"
+      - "D. Hữu Thỉnh"
+    correct: "C"
+
+  van_12:
+    category: "Ngữ văn"
+    question: "Nữ sĩ nào là tác giả của bài thơ tình nổi tiếng \"Sóng\"?"
+    options:
+      - "A. Hồ Xuân Hương"
+      - "B. Bà Huyện Thanh Quan"
+      - "C. Ý Nhi"
+      - "D. Xuân Quỳnh"
+    correct: "D"
+
+  van_13:
+    category: "Ngữ văn"
+    question: "Tùy bút \"Người lái đò Sông Đà\" là tác phẩm tiêu biểu của nhà văn nào?"
+    options:
+      - "A. Nguyễn Tuân"
+      - "B. Hoàng Phủ Ngọc Tường"
+      - "C. Thạch Lam"
+      - "D. Vũ Bằng"
+    correct: "A"
+
+  van_14:
+    category: "Ngữ văn"
+    question: "Bản \"Tuyên ngôn Độc lập\" (2/9/1945) do ai soạn thảo và đọc tại Ba Đình?"
+    options:
+      - "A. Phạm Văn Đồng"
+      - "B. Hồ Chí Minh"
+      - "C. Võ Nguyên Giáp"
+      - "D. Trường Chinh"
+    correct: "B"
+
+  van_15:
+    category: "Ngữ văn"
+    question: "Hình ảnh \"Mặt trời của mẹ em nằm trên lưng\" sử dụng biện pháp tu từ nào?"
+    options:
+      - "A. So sánh"
+      - "B. Nhân hóa"
+      - "C. Ẩn dụ"
+      - "D. Điệp ngữ"
+    correct: "C"
+
+  van_16:
+    category: "Ngữ văn"
+    question: "Tiểu thuyết trào phúng \"Số đỏ\" với nhân vật Xuân Tóc Đỏ là của nhà văn nào?"
+    options:
+      - "A. Nam Cao"
+      - "B. Ngô Tất Tố"
+      - "C. Nguyễn Công Hoan"
+      - "D. Vũ Trọng Phụng"
+    correct: "D"
+
+  # --- LỊCH SỬ (14 câu) ---
+  su_1:
+    category: "Lịch sử"
+    question: "Quốc hiệu đầu tiên của nhà nước thời các vua Hùng là gì?"
+    options:
+      - "A. Văn Lang"
+      - "B. Âu Lạc"
+      - "C. Vạn Xuân"
+      - "D. Đại Cồ Việt"
+    correct: "A"
+
+  su_2:
+    category: "Lịch sử"
+    question: "Cuộc khởi nghĩa Hai Bà Trưng chống quân Đông Hán bùng nổ vào năm nào?"
+    options:
+      - "A. Năm 248"
+      - "B. Năm 40"
+      - "C. Năm 542"
+      - "D. Năm 938"
+    correct: "B"
+
+  su_3:
+    category: "Lịch sử"
+    question: "Ai lãnh đạo chiến thắng Bạch Đằng năm 938, kết thúc hơn 1000 năm Bắc thuộc?"
+    options:
+      - "A. Đinh Bộ Lĩnh"
+      - "B. Lê Hoàn"
+      - "C. Ngô Quyền"
+      - "D. Lý Thường Kiệt"
+    correct: "C"
+
+  su_4:
+    category: "Lịch sử"
+    question: "Năm 1010, vua Lý Thái Tổ ban chiếu dời đô từ Hoa Lư về đâu?"
+    options:
+      - "A. Cổ Loa"
+      - "B. Phú Xuân"
+      - "C. Tây Đô"
+      - "D. Đại La (Thăng Long)"
+    correct: "D"
+
+  su_5:
+    category: "Lịch sử"
+    question: "Vị danh tướng nhà Trần chỉ huy đánh thắng quân Nguyên - Mông thế kỷ XIII là?"
+    options:
+      - "A. Trần Quốc Tuấn"
+      - "B. Lý Thường Kiệt"
+      - "C. Nguyễn Trãi"
+      - "D. Phạm Ngũ Lão"
+    correct: "A"
+
+  su_6:
+    category: "Lịch sử"
+    question: "Ai là người lãnh đạo khởi nghĩa Lam Sơn (1418 - 1427) đánh đuổi giặc Minh?"
+    options:
+      - "A. Nguyễn Huệ"
+      - "B. Lê Lợi"
+      - "C. Trần Nhân Tông"
+      - "D. Lý Công Uẩn"
+    correct: "B"
+
+  su_7:
+    category: "Lịch sử"
+    question: "Vua Quang Trung đại phá quân Thanh trong trận Ngọc Hồi - Đống Đa năm nào?"
+    options:
+      - "A. Năm 1771"
+      - "B. Năm 1785"
+      - "C. Năm 1789"
+      - "D. Năm 1802"
+    correct: "C"
+
+  su_8:
+    category: "Lịch sử"
+    question: "Chiến dịch Điện Biên Phủ giành thắng lợi hoàn toàn vào ngày tháng năm nào?"
+    options:
+      - "A. 19/8/1945"
+      - "B. 2/9/1945"
+      - "C. 13/3/1954"
+      - "D. 7/5/1954"
+    correct: "D"
+
+  su_9:
+    category: "Lịch sử"
+    question: "Chiến dịch lịch sử giải phóng hoàn toàn miền Nam ngày 30/4/1975 mang tên gì?"
+    options:
+      - "A. Chiến dịch Hồ Chí Minh"
+      - "B. Chiến dịch Tây Nguyên"
+      - "C. Chiến dịch Biên giới"
+      - "D. Chiến dịch Việt Bắc"
+    correct: "A"
+
+  su_10:
+    category: "Lịch sử"
+    question: "Đảng Cộng sản Việt Nam được thành lập vào ngày tháng năm nào?"
+    options:
+      - "A. 19/5/1941"
+      - "B. 3/2/1930"
+      - "C. 2/9/1945"
+      - "D. 22/12/1944"
+    correct: "B"
+
+  su_11:
+    category: "Lịch sử"
+    question: "Chiến tranh thế giới thứ nhất diễn ra trong khoảng thời gian nào?"
+    options:
+      - "A. 1911 - 1915"
+      - "B. 1939 - 1945"
+      - "C. 1914 - 1918"
+      - "D. 1917 - 1921"
+    correct: "C"
+
+  su_12:
+    category: "Lịch sử"
+    question: "Chiến tranh thế giới thứ hai chính thức kết thúc vào năm nào?"
+    options:
+      - "A. Năm 1939"
+      - "B. Năm 1941"
+      - "C. Năm 1943"
+      - "D. Năm 1945"
+    correct: "D"
+
+  su_13:
+    category: "Lịch sử"
+    question: "Tổ chức Liên Hợp Quốc (UN) chính thức được thành lập vào năm nào?"
+    options:
+      - "A. Năm 1945"
+      - "B. Năm 1949"
+      - "C. Năm 1954"
+      - "D. Năm 1967"
+    correct: "A"
+
+  su_14:
+    category: "Lịch sử"
+    question: "Cuộc Cách mạng công nghiệp lần thứ nhất (thế kỷ XVIII) khởi phát ở nước nào?"
+    options:
+      - "A. Pháp"
+      - "B. Anh"
+      - "C. Đức"
+      - "D. Mỹ"
+    correct: "B"
+
+  # --- ĐỊA LÝ (14 câu) ---
+  dia_1:
+    category: "Địa lý"
+    question: "Đỉnh núi cao nhất Việt Nam (\"Nóc nhà Đông Dương\") là đỉnh nào?"
+    options:
+      - "A. Fansipan"
+      - "B. Ngọc Linh"
+      - "C. Pu Si Lung"
+      - "D. Bạch Mã"
+    correct: "A"
+
+  dia_2:
+    category: "Địa lý"
+    question: "Hai quần đảo Hoàng Sa và Trường Sa của Việt Nam nằm trên vùng biển nào?"
+    options:
+      - "A. Biển Hoa Đông"
+      - "B. Biển Đông"
+      - "C. Biển Java"
+      - "D. Vịnh Thái Lan"
+    correct: "B"
+
+  dia_3:
+    category: "Địa lý"
+    question: "Đồng bằng có diện tích lớn nhất nước ta là đồng bằng nào?"
+    options:
+      - "A. Đồng bằng sông Hồng"
+      - "B. Đồng bằng Thanh Hóa"
+      - "C. Đồng bằng sông Cửu Long"
+      - "D. Đồng bằng Nghệ An"
+    correct: "C"
+
+  dia_4:
+    category: "Địa lý"
+    question: "Dãy núi nào là ranh giới khí hậu tự nhiên giữa miền Bắc và miền Nam nước ta?"
+    options:
+      - "A. Dãy Hoàng Liên Sơn"
+      - "B. Dãy Trường Sơn Bắc"
+      - "C. Dãy Tam Điệp"
+      - "D. Dãy Bạch Mã"
+    correct: "D"
+
+  dia_5:
+    category: "Địa lý"
+    question: "Kiểu khí hậu đặc trưng của Việt Nam là gì?"
+    options:
+      - "A. Nhiệt đới ẩm gió mùa"
+      - "B. Ôn đới hải dương"
+      - "C. Hoang mạc khô hạn"
+      - "D. Cận cực giá lạnh"
+    correct: "A"
+
+  dia_6:
+    category: "Địa lý"
+    question: "Vườn quốc gia đầu tiên của Việt Nam (thành lập năm 1962) là?"
+    options:
+      - "A. Vườn quốc gia Ba Vì"
+      - "B. Vườn quốc gia Cúc Phương"
+      - "C. Vườn quốc gia Cát Tiên"
+      - "D. Vườn quốc gia Bạch Mã"
+    correct: "B"
+
+  dia_7:
+    category: "Địa lý"
+    question: "Việt Nam nằm hoàn toàn trong múi giờ nào theo giờ chuẩn quốc tế (UTC)?"
+    options:
+      - "A. UTC+5"
+      - "B. UTC+6"
+      - "C. UTC+7"
+      - "D. UTC+8"
+    correct: "C"
+
+  dia_8:
+    category: "Địa lý"
+    question: "Con sông nào có lưu lượng nước lớn nhất thế giới?"
+    options:
+      - "A. Sông Mê Kông"
+      - "B. Sông Trường Giang"
+      - "C. Sông Mississippi"
+      - "D. Sông Amazon"
+    correct: "D"
+
+  dia_9:
+    category: "Địa lý"
+    question: "Đại dương có diện tích lớn nhất trên Trái Đất là đại dương nào?"
+    options:
+      - "A. Thái Bình Dương"
+      - "B. Đại Tây Dương"
+      - "C. Ấn Độ Dương"
+      - "D. Bắc Băng Dương"
+    correct: "A"
+
+  dia_10:
+    category: "Địa lý"
+    question: "Châu lục nào có diện tích lớn nhất thế giới?"
+    options:
+      - "A. Châu Phi"
+      - "B. Châu Á"
+      - "C. Châu Mỹ"
+      - "D. Châu Âu"
+    correct: "B"
+
+  dia_11:
+    category: "Địa lý"
+    question: "Thủ đô của nước Nhật Bản là thành phố nào?"
+    options:
+      - "A. Kyoto"
+      - "B. Osaka"
+      - "C. Tokyo"
+      - "D. Nagoya"
+    correct: "C"
+
+  dia_12:
+    category: "Địa lý"
+    question: "Thủ đô của nước Úc (Australia) là thành phố nào?"
+    options:
+      - "A. Sydney"
+      - "B. Melbourne"
+      - "C. Brisbane"
+      - "D. Canberra"
+    correct: "D"
+
+  dia_13:
+    category: "Địa lý"
+    question: "Đường Xích Đạo chia Trái Đất thành hai bán cầu nào?"
+    options:
+      - "A. Bắc bán cầu và Nam bán cầu"
+      - "B. Đông bán cầu và Tây bán cầu"
+      - "C. Bán cầu lục địa và đại dương"
+      - "D. Cực Bắc và Cực Nam"
+    correct: "A"
+
+  dia_14:
+    category: "Địa lý"
+    question: "Trái Đất tự quay quanh trục một vòng hết khoảng bao nhiêu giờ?"
+    options:
+      - "A. 12 giờ"
+      - "B. 24 giờ"
+      - "C. 36 giờ"
+      - "D. 48 giờ"
+    correct: "B"
+
+  # --- TIẾNG ANH (14 câu) ---
+  anh_1:
+    category: "Tiếng Anh"
+    question: "Chọn đáp án đúng: \"She _____ to school every day.\""
+    options:
+      - "A. go"
+      - "B. going"
+      - "C. goes"
+      - "D. gone"
+    correct: "C"
+
+  anh_2:
+    category: "Tiếng Anh"
+    question: "Chọn đáp án đúng: \"Yesterday, we _____ a great movie together.\""
+    options:
+      - "A. watch"
+      - "B. watched"
+      - "C. watching"
+      - "D. watches"
+    correct: "B"
+
+  anh_3:
+    category: "Tiếng Anh"
+    question: "Chọn đáp án đúng: \"If it rains tomorrow, we _____ at home.\""
+    options:
+      - "A. will stay"
+      - "B. stayed"
+      - "C. would stay"
+      - "D. staying"
+    correct: "A"
+
+  anh_4:
+    category: "Tiếng Anh"
+    question: "Chọn đáp án đúng: \"If I _____ you, I would study harder.\""
+    options:
+      - "A. am"
+      - "B. is"
+      - "C. are"
+      - "D. were"
+    correct: "D"
+
+  anh_5:
+    category: "Tiếng Anh"
+    question: "Chọn giới từ đúng: \"My birthday is _____ May 15th.\""
+    options:
+      - "A. in"
+      - "B. on"
+      - "C. at"
+      - "D. by"
+    correct: "B"
+
+  anh_6:
+    category: "Tiếng Anh"
+    question: "Chọn giới từ đúng: \"He is very interested _____ playing Minecraft.\""
+    options:
+      - "A. in"
+      - "B. on"
+      - "C. at"
+      - "D. for"
+    correct: "A"
+
+  anh_7:
+    category: "Tiếng Anh"
+    question: "Từ tiếng Anh nào ĐỒNG NGHĨA với \"enormous\"?"
+    options:
+      - "A. tiny"
+      - "B. narrow"
+      - "C. huge"
+      - "D. weak"
+    correct: "C"
+
+  anh_8:
+    category: "Tiếng Anh"
+    question: "Từ tiếng Anh nào TRÁI NGHĨA với \"ancient\"?"
+    options:
+      - "A. old"
+      - "B. historic"
+      - "C. classic"
+      - "D. modern"
+    correct: "D"
+
+  anh_9:
+    category: "Tiếng Anh"
+    question: "Cụm động từ \"give up\" có nghĩa tiếng Việt là gì?"
+    options:
+      - "A. Từ bỏ"
+      - "B. Tiếp tục"
+      - "C. Tìm kiếm"
+      - "D. Chăm sóc"
+    correct: "A"
+
+  anh_10:
+    category: "Tiếng Anh"
+    question: "Cụm động từ \"look after\" có nghĩa tiếng Việt là gì?"
+    options:
+      - "A. Nhìn lên"
+      - "B. Chăm sóc"
+      - "C. Tra cứu"
+      - "D. Mong đợi"
+    correct: "B"
+
+  anh_11:
+    category: "Tiếng Anh"
+    question: "Chọn đáp án đúng: \"This is the _____ book I have ever read.\""
+    options:
+      - "A. good"
+      - "B. better"
+      - "C. best"
+      - "D. most good"
+    correct: "C"
+
+  anh_12:
+    category: "Tiếng Anh"
+    question: "Chọn đáp án đúng: \"They have lived in Hanoi _____ 2015.\""
+    options:
+      - "A. for"
+      - "B. in"
+      - "C. at"
+      - "D. since"
+    correct: "D"
+
+  anh_13:
+    category: "Tiếng Anh"
+    question: "Chọn đại từ quan hệ đúng: \"The girl _____ is sitting next to me is my sister.\""
+    options:
+      - "A. who"
+      - "B. which"
+      - "C. whose"
+      - "D. where"
+    correct: "A"
+
+  anh_14:
+    category: "Tiếng Anh"
+    question: "Câu bị động của \"Tom writes a letter.\" là câu nào?"
+    options:
+      - "A. A letter was written by Tom."
+      - "B. A letter is written by Tom."
+      - "C. A letter is writing by Tom."
+      - "D. A letter wrote by Tom."
+    correct: "B"
+
+  # --- TIN HỌC (10 câu) ---
+  tin_1:
+    category: "Tin học"
+    question: "Giá trị thập phân của số nhị phân 1101₂ là bao nhiêu?"
+    options:
+      - "A. 11"
+      - "B. 12"
+      - "C. 13"
+      - "D. 14"
+    correct: "C"
+
+  tin_2:
+    category: "Tin học"
+    question: "1 Byte (B) tương đương với bao nhiêu Bit (b)?"
+    options:
+      - "A. 4 bit"
+      - "B. 8 bit"
+      - "C. 16 bit"
+      - "D. 1024 bit"
+    correct: "B"
+
+  tin_3:
+    category: "Tin học"
+    question: "Trong mạng máy tính, dịch vụ DNS có chức năng chính là gì?"
+    options:
+      - "A. Phân giải tên miền sang địa chỉ IP"
+      - "B. Mã hóa dữ liệu truyền tải"
+      - "C. Gửi và nhận thư điện tử"
+      - "D. Nén tệp tin trên máy chủ"
+    correct: "A"
+
+  tin_4:
+    category: "Tin học"
+    question: "Giao thức nào dùng để truyền tải trang web có mã hóa bảo mật?"
+    options:
+      - "A. HTTP"
+      - "B. FTP"
+      - "C. SMTP"
+      - "D. HTTPS"
+    correct: "D"
+
+  tin_5:
+    category: "Tin học"
+    question: "Trong ngôn ngữ HTML, thẻ nào được dùng để tạo siêu liên kết?"
+    options:
+      - "A. <a>"
+      - "B. <p>"
+      - "C. <img>"
+      - "D. <div>"
+    correct: "A"
+
+  tin_6:
+    category: "Tin học"
+    question: "Trong ngôn ngữ lập trình Python, hàm nào dùng để in dữ liệu ra màn hình?"
+    options:
+      - "A. input()"
+      - "B. echo()"
+      - "C. print()"
+      - "D. write()"
+    correct: "C"
+
+  tin_7:
+    category: "Tin học"
+    question: "Trong ngôn ngữ truy vấn CSDL SQL, lệnh nào dùng để lấy dữ liệu từ bảng?"
+    options:
+      - "A. INSERT"
+      - "B. SELECT"
+      - "C. DELETE"
+      - "D. UPDATE"
+    correct: "B"
+
+  tin_8:
+    category: "Tin học"
+    question: "Thuật toán tìm kiếm nhị phân (Binary Search) yêu cầu danh sách đầu vào phải?"
+    options:
+      - "A. Chỉ chứa số chẵn"
+      - "B. Có độ dài chẵn"
+      - "C. Không chứa số 0"
+      - "D. Đã được sắp xếp"
+    correct: "D"
+
+  tin_9:
+    category: "Tin học"
+    question: "Loại bộ nhớ nào bị mất toàn bộ dữ liệu khi máy tính tắt nguồn?"
+    options:
+      - "A. RAM"
+      - "B. ROM"
+      - "C. SSD"
+      - "D. HDD"
+    correct: "A"
+
+  tin_10:
+    category: "Tin học"
+    question: "Số thập phân 10 được biểu diễn trong hệ nhị phân là dãy bit nào?"
+    options:
+      - "A. 1001"
+      - "B. 1100"
+      - "C. 1010"
+      - "D. 1011"
+    correct: "C"
+
+  # --- GDCD / PHÁP LUẬT (8 câu) ---
+  gdcd_1:
+    category: "GDCD"
+    question: "Văn bản quy phạm pháp luật có hiệu lực pháp lý cao nhất ở Việt Nam là gì?"
+    options:
+      - "A. Hiến pháp"
+      - "B. Nghị định"
+      - "C. Thông tư"
+      - "D. Quyết định"
+    correct: "A"
+
+  gdcd_2:
+    category: "GDCD"
+    question: "Công dân Việt Nam đủ bao nhiêu tuổi thì có quyền bầu cử đại biểu Quốc hội?"
+    options:
+      - "A. Đủ 16 tuổi"
+      - "B. Đủ 18 tuổi"
+      - "C. Đủ 20 tuổi"
+      - "D. Đủ 21 tuổi"
+    correct: "B"
+
+  gdcd_3:
+    category: "GDCD"
+    question: "Công dân Việt Nam đủ bao nhiêu tuổi thì có quyền ứng cử đại biểu Quốc hội?"
+    options:
+      - "A. Đủ 18 tuổi"
+      - "B. Đủ 20 tuổi"
+      - "C. Đủ 21 tuổi"
+      - "D. Đủ 25 tuổi"
+    correct: "C"
+
+  gdcd_4:
+    category: "GDCD"
+    question: "Người đủ bao nhiêu tuổi được phép điều khiển xe gắn máy dưới 50cm³?"
+    options:
+      - "A. Đủ 16 tuổi"
+      - "B. Đủ 14 tuổi"
+      - "C. Đủ 18 tuổi"
+      - "D. Đủ 15 tuổi"
+    correct: "A"
+
+  gdcd_5:
+    category: "GDCD"
+    question: "Người đủ bao nhiêu tuổi được phép thi bằng lái xe mô tô hạng A1?"
+    options:
+      - "A. Đủ 16 tuổi"
+      - "B. Đủ 18 tuổi"
+      - "C. Đủ 20 tuổi"
+      - "D. Đủ 21 tuổi"
+    correct: "B"
+
+  gdcd_6:
+    category: "GDCD"
+    question: "Theo Hiến pháp Việt Nam, quyền và nghĩa vụ của công dân có mối quan hệ gì?"
+    options:
+      - "A. Độc lập hoàn toàn"
+      - "B. Đối lập nhau"
+      - "C. Chỉ cần thực hiện quyền"
+      - "D. Không tách rời nhau"
+    correct: "D"
+
+  gdcd_7:
+    category: "GDCD"
+    question: "Người đủ bao nhiêu tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm?"
+    options:
+      - "A. Đủ 14 tuổi"
+      - "B. Đủ 16 tuổi"
+      - "C. Đủ 18 tuổi"
+      - "D. Đủ 20 tuổi"
+    correct: "B"
+
+  gdcd_8:
+    category: "GDCD"
+    question: "Tại giao lộ có đèn tín hiệu, khi đèn đỏ bật sáng người đi đường phải làm gì?"
+    options:
+      - "A. Đi chậm lại"
+      - "B. Bấm còi rồi đi tiếp"
+      - "C. Dừng lại trước vạch dừng"
+      - "D. Quay đầu xe ngay"
+    correct: "C"

@@ -1,0 +1,395 @@
+# ============================================================
+# Fill-in-the-Blank & Sắp xếp cụm từ (THCS/THPT & SoraMC)
+# ============================================================
+
+entries:
+  # --- CA DAO / TỤC NGỮ VIỆT NAM (18 mục) ---
+  - category: "Tục ngữ"
+    prompt: "Có công mài sắt, có ngày nên ____"
+    answers: ["kim"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Ăn quả nhớ kẻ trồng ____"
+    answers: ["cây", "cay"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Uống nước nhớ ____"
+    answers: ["nguồn", "nguon"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Đi một ngày đàng, học một sàng ____"
+    answers: ["khôn", "khon"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Học thầy không tày học ____"
+    answers: ["bạn", "ban"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Lá lành đùm lá ____"
+    answers: ["rách", "rach"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Thất bại là mẹ thành ____"
+    answers: ["công", "cong"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Gần mực thì đen, gần đèn thì ____"
+    answers: ["rạng", "rang", "sáng", "sang"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi ____"
+    answers: ["cao"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Tốt gỗ hơn tốt nước ____"
+    answers: ["sơn", "son"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Đói cho sạch, rách cho ____"
+    answers: ["thơm", "thom"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Chị ngã em ____"
+    answers: ["nâng", "nang"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Bầu ơi thương lấy bí cùng, tuy rằng khác giống nhưng chung một ____"
+    answers: ["giàn", "gian"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Công cha như núi Thái Sơn, nghĩa mẹ như nước trong ____ chảy ra"
+    answers: ["nguồn", "nguon"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Nhất tự vi sư, bán tự vi ____"
+    answers: ["sư", "su"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa ____ nhau"
+    answers: ["lòng", "long"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Chớ thấy sóng cả mà ngã tay ____"
+    answers: ["chèo", "cheo"]
+    ignore-diacritics: true
+
+  - category: "Tục ngữ"
+    prompt: "Cái nết đánh chết cái ____"
+    answers: ["đẹp", "dep"]
+    ignore-diacritics: true
+
+  # --- THƠ VĂN THCS & THPT (16 mục) ---
+  - category: "Ngữ văn"
+    prompt: "(Truyện Kiều) Trăm năm trong cõi người ta, chữ tài chữ ____ khéo là ghét nhau"
+    answers: ["mệnh", "menh"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Truyện Kiều) Cỏ non xanh tận chân trời, cành lê trắng điểm một vài bông ____"
+    answers: ["hoa"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Tây Tiến) Sông Mã xa rồi Tây Tiến ơi! Nhớ về rừng núi nhớ ____ vơi"
+    answers: ["chơi", "choi"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Tây Tiến) Dốc lên khúc khuỷu dốc thăm thẳm, heo hút cồn mây súng ngửi ____"
+    answers: ["trời", "troi"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Sóng) Dữ dội và dịu êm, ồn ào và ____"
+    answers: ["lặng lẽ", "lang le"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Sóng) Con sóng dưới lòng sâu, con sóng trên mặt ____"
+    answers: ["nước", "nuoc"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Việt Bắc) Mình về mình có nhớ ta, mười lăm năm ấy thiết tha ____"
+    answers: ["mặn nồng", "man nong"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Việt Bắc) Rừng xanh hoa chuối đỏ tươi, đèo cao nắng ánh dao gài ____"
+    answers: ["thắt lưng", "that lung"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Đồng chí) Quê hương anh nước mặn đồng chua, làng tôi nghèo đất cày lên ____"
+    answers: ["sỏi đá", "soi da"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Đồng chí) Đêm nay rừng hoang sương muối, đứng cạnh bên nhau chờ giặc tới, đầu súng ____ treo"
+    answers: ["trăng", "trang"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Tiểu đội xe không kính) Không có kính không phải vì xe không có kính, bom giật bom rung kính ____ đi rồi"
+    answers: ["vỡ", "vo"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Lượm) Chú bé loắt choắt, cái xắc xinh xinh, cái chân thoăn thoắt, cái đầu ____"
+    answers: ["nghênh nghênh", "nghenh nghenh"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Bếp lửa) Một bếp lửa chờn vờn sương sớm, một bếp lửa ấp iu ____"
+    answers: ["nồng đượm", "nong duom"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Đoàn thuyền đánh cá) Mặt trời xuống biển như hòn lửa, sóng đã cài then đêm ____"
+    answers: ["sập cửa", "sap cua"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Sang thu) Bỗng nhận ra hương ổi, phả vào trong gió se, sương chùng chình qua ngõ, hình như ____ đã về"
+    answers: ["thu"]
+    ignore-diacritics: true
+
+  - category: "Ngữ văn"
+    prompt: "(Mùa xuân nho nhỏ) Mọc giữa dòng sông xanh, một bông hoa tím ____"
+    answers: ["biếc", "biec"]
+    ignore-diacritics: true
+
+  # --- KIẾN THỨC KHOA HỌC: LÝ - HÓA - SINH - ĐỊA - SỬ (15 mục) ---
+  - category: "Vật lý"
+    prompt: "Theo định luật II Newton, lực F bằng tích của khối lượng m và ____ a (F = m.a)"
+    answers: ["gia tốc", "gia toc"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    prompt: "Vận tốc v của chuyển động thẳng đều bằng quãng đường s chia cho ____ t"
+    answers: ["thời gian", "thoi gian"]
+    ignore-diacritics: true
+
+  - category: "Vật lý"
+    prompt: "Hai điện tích cùng dấu thì đẩy nhau, hai điện tích trái dấu thì ____ nhau"
+    answers: ["hút", "hut"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    prompt: "Quỳ tím chuyển sang màu ____ khi nhúng vào dung dịch axit (acid)"
+    answers: ["đỏ", "do"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    prompt: "Quỳ tím chuyển sang màu ____ khi nhúng vào dung dịch bazơ (kiềm)"
+    answers: ["xanh"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    prompt: "Phản ứng giữa axit và bazơ tạo thành muối và nước gọi là phản ứng ____"
+    answers: ["trung hòa", "trung hoa"]
+    ignore-diacritics: true
+
+  - category: "Hóa học"
+    prompt: "Theo định luật bảo toàn khối lượng, tổng khối lượng các chất tham gia phản ứng ____ tổng khối lượng sản phẩm"
+    answers: ["bằng", "bang"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    prompt: "Trong quá trình quang hợp, cây xanh hấp thụ khí CO2 và thải ra khí ____"
+    answers: ["O2", "oxy", "oxi", "oxygen"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    prompt: "Bào quan chứa sắc tố diệp lục giúp thực vật quang hợp là ____"
+    answers: ["lục lạp", "luc lap"]
+    ignore-diacritics: true
+
+  - category: "Sinh học"
+    prompt: "Đơn vị cấu trúc và chức năng cơ bản của mọi cơ thể sống là ____"
+    answers: ["tế bào", "te bao"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    prompt: "Trái Đất tự quay quanh trục theo hướng từ Tây sang ____"
+    answers: ["Đông", "Dong"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    prompt: "Bán đảo Đông Dương gồm ba nước: Việt Nam, Lào và ____"
+    answers: ["Campuchia", "Cam-pu-chia", "Cambodia"]
+    ignore-diacritics: true
+
+  - category: "Địa lý"
+    prompt: "Hệ Mặt Trời hiện nay có tổng cộng ____ hành tinh quay quanh Mặt Trời"
+    answers: ["8", "tám", "tam"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    prompt: "Chiến dịch Hồ Chí Minh lịch sử kết thúc thắng lợi vào ngày 30 tháng ____ năm 1975"
+    answers: ["4", "tư", "tu"]
+    ignore-diacritics: true
+
+  - category: "Lịch sử"
+    prompt: "Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập tại Quảng trường ____ (Hà Nội)"
+    answers: ["Ba Đình", "Ba Dinh"]
+    ignore-diacritics: true
+
+  # --- TIẾNG ANH: THÀNH NGỮ & NGỮ PHÁP (10 mục) ---
+  - category: "Tiếng Anh"
+    prompt: "(Thành ngữ Tiếng Anh) Practice makes ____ (Có công mài sắt có ngày nên kim)"
+    answers: ["perfect"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    prompt: "(Thành ngữ Tiếng Anh) Time is ____ (Thời gian là vàng bạc)"
+    answers: ["money"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    prompt: "(Thành ngữ Tiếng Anh) Actions speak louder than ____ (Nói ít làm nhiều)"
+    answers: ["words"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    prompt: "(Thành ngữ Tiếng Anh) Better late than ____ (Muộn còn hơn không)"
+    answers: ["never"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    prompt: "(Thành ngữ Tiếng Anh) Knowledge is ____ (Tri thức là sức mạnh)"
+    answers: ["power"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    prompt: "(Ngữ pháp Tiếng Anh) She is very interested ____ learning English."
+    answers: ["in"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    prompt: "(Ngữ pháp Tiếng Anh) I am looking forward to ____ you soon. (động từ 'see')"
+    answers: ["seeing"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    prompt: "(Ngữ pháp Tiếng Anh) He is good ____ solving math problems."
+    answers: ["at"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    prompt: "(Ngữ pháp Tiếng Anh) We have lived in Hanoi ____ 2018. (since / for)"
+    answers: ["since"]
+    ignore-diacritics: true
+
+  - category: "Tiếng Anh"
+    prompt: "(Ngữ pháp Tiếng Anh) If I ____ you, I would study harder. (câu điều kiện loại 2)"
+    answers: ["were"]
+    ignore-diacritics: true
+
+  # --- MẸO SORAMC & MINECRAFT (8 mục) ---
+  - category: "Mẹo SoraMC"
+    prompt: "Muốn bay miễn phí trong vùng đất đã claim trên SoraMC, gõ lệnh /____ (chat tên lệnh, không gõ dấu /)"
+    answers: ["cfly"]
+    ignore-diacritics: true
+
+  - category: "Mẹo SoraMC"
+    prompt: "Muốn mở giao diện bán nhanh đồ trong túi trên SoraMC, gõ lệnh /____ (chat tên lệnh, không gõ dấu /)"
+    answers: ["sellgui"]
+    ignore-diacritics: true
+
+  - category: "Mẹo SoraMC"
+    prompt: "Muốn mở cửa hàng mua đồ cơ bản trên SoraMC, gõ lệnh /____ (chat tên lệnh, không gõ dấu /)"
+    answers: ["shop"]
+    ignore-diacritics: true
+
+  - category: "Mẹo SoraMC"
+    prompt: "Muốn dịch chuyển ngẫu nhiên ra thế giới sinh tồn trên SoraMC, gõ lệnh /____ (chat tên lệnh, không gõ dấu /)"
+    answers: ["rtp", "sorartp"]
+    ignore-diacritics: true
+
+  - category: "Mẹo Minecraft"
+    prompt: "Đặt 1 chiếc giường và bấm ngủ ở Nether sẽ gây ra một vụ ____"
+    answers: ["nổ", "no"]
+    ignore-diacritics: true
+
+  - category: "Mẹo Minecraft"
+    prompt: "Để nâng cấp giáp Kim Cương lên Netherite, ta dùng bàn ____ (Smithing Table)"
+    answers: ["rèn", "ren"]
+    ignore-diacritics: true
+
+  - category: "Mẹo Minecraft"
+    prompt: "Đổ nước lên nguồn dung nham (Lava Source) trong Minecraft sẽ tạo thành khối ____ (Obsidian)"
+    answers: ["hắc diện thạch", "hac dien thach", "obsidian"]
+    ignore-diacritics: true
+
+  - category: "Mẹo Minecraft"
+    prompt: "Khi cho lợn (Pig) ăn củ ____, nó sẽ đi theo bạn"
+    answers: ["cà rốt", "ca rot", "carrot"]
+    ignore-diacritics: true
+
+  # --- SẮP XẾP CỤM TỪ (ĐẢO THEO TỪNG TIẾNG - 10 mục) ---
+  - category: "Sắp xếp câu"
+    scramble-phrase: "Có công mài sắt"
+    answers: ["Có công mài sắt"]
+    ignore-diacritics: true
+
+  - category: "Sắp xếp câu"
+    scramble-phrase: "Uống nước nhớ nguồn"
+    answers: ["Uống nước nhớ nguồn"]
+    ignore-diacritics: true
+
+  - category: "Sắp xếp câu"
+    scramble-phrase: "Học ăn học nói"
+    answers: ["Học ăn học nói"]
+    ignore-diacritics: true
+
+  - category: "Sắp xếp câu"
+    scramble-phrase: "Sora Chill sinh tồn"
+    answers: ["Sora Chill sinh tồn"]
+    ignore-diacritics: true
+
+  - category: "Sắp xếp câu"
+    scramble-phrase: "Tiên học lễ hậu học văn"
+    answers: ["Tiên học lễ hậu học văn"]
+    ignore-diacritics: true
+
+  - category: "Sắp xếp câu"
+    scramble-phrase: "Ăn quả nhớ kẻ trồng cây"
+    answers: ["Ăn quả nhớ kẻ trồng cây"]
+    ignore-diacritics: true
+
+  - category: "Sắp xếp câu"
+    scramble-phrase: "Lá lành đùm lá rách"
+    answers: ["Lá lành đùm lá rách"]
+    ignore-diacritics: true
+
+  - category: "Sắp xếp câu"
+    scramble-phrase: "Học đi đôi với hành"
+    answers: ["Học đi đôi với hành"]
+    ignore-diacritics: true
+
+  - category: "Sắp xếp câu"
+    scramble-phrase: "Đoàn kết là sức mạnh"
+    answers: ["Đoàn kết là sức mạnh"]
+    ignore-diacritics: true
+
+  - category: "Sắp xếp câu"
+    scramble-phrase: "Tri thức là sức mạnh"
+    answers: ["Tri thức là sức mạnh"]
+    ignore-diacritics: true
